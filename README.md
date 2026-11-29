@@ -1,32 +1,27 @@
 # Kleiton Bernardino
 
-**Senior Systems, Protocol & Distributed Systems Engineer**  
-Specialized in Soroban (Rust), Stellar Protocol, High-Performance Backends (Go, C++17, TypeScript) and Formal Verification.
+**Quantum Software & Distributed Systems Engineer**  
+Building pre-flight verification tooling for quantum error correction (`Qiskit`, `Stim`, `IBM Quantum`) and deterministic backend/protocol infrastructure (`Rust`, `Go`, `TypeScript`, `Python`, `C++17`).
 
-[![Stellar](https://img.shields.io/badge/Stellar-Soroban%20SDK-blue?logo=stellar&logoColor=white)](https://stellar.org)
-[![Rust](https://img.shields.io/badge/Rust-2021%20Edition-black?logo=rust&logoColor=white)](https://www.rust-lang.org)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.x-blue?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
-[![Go](https://img.shields.io/badge/Go-1.22+-00ADD8?logo=go&logoColor=white)](https://golang.org)
-[![Next.js](https://img.shields.io/badge/Next.js-15%20App%20Router-black?logo=next.js&logoColor=white)](https://nextjs.org)
-[![Delivery](https://img.shields.io/badge/Delivery-Sub--2h%20Turnaround-brightgreen)](#)
-[![Tests](https://img.shields.io/badge/Tests-100%25%20Verified%20TDD-success)](#)
+[![Portfolio](https://img.shields.io/badge/Portfolio-GitHub%20Pages-0f172a?style=flat-square)](https://kleitonbernardino-lab.github.io)
+[![qiskit-neat-fold CI](https://img.shields.io/github/actions/workflow/status/kleitonbernardino-lab/qiskit-neat-fold/ci.yml?branch=main&label=qiskit-neat-fold%20CI&style=flat-square)](https://github.com/kleitonbernardino-lab/qiskit-neat-fold/actions)
+[![Live Estimator](https://img.shields.io/badge/App-QEC%20Pre--Flight%20Calculator-2563eb?style=flat-square)](https://qiskit-neat-fold.vercel.app)
 
 ---
 
-### 🏛️ Engineering Philosophy & Cleanroom Delivery
-I build deterministic, financial-grade distributed architectures and open-source protocol primitives with strict zero-regression guarantees:
-- **Smart Contracts & Web3:** Soroban smart contracts (soroban-sdk v22+, 
-o_std, state TTL lifecycle, ledger footpriting), Stellar Horizon/RPC integrations (@stellar/stellar-sdk v17), cryptographic signature multi-auth, escrow mechanics.
-- **Backend & Systems:** Concurrency verification, bounded storage, monotonic sequence counters, idempotent transactional flows, REST & GraphQL APIs.
-- **Frontend Architecture:** Next.js 15 App Router, React 19, Tailwind CSS v4, strict token systems, WCAG 2.1 AA accessibility compliance.
-- **Cleanroom Protocol:** Every pull request includes isolated unit and regression test suites, zero speculative changes, and full cleanroom branch isolation.
+### Quantum Error Correction & Compiler Tooling
+- **[`qiskit-neat-fold`](https://github.com/kleitonbernardino-lab/qiskit-neat-fold)** — Pre-flight Clifford noise-survival estimator, topological $R_{ZZ}(\theta)$ folding, and stabilizer syndrome readout-conflict guard designed for `0.0 RU` screening before QPU dispatch.
+  - **Hardware Verification (`156-qubit IBM Heron r2` — `ibm_kingston`, Job `dc5o8c6q4uuc73aajg9g`):**
+    - Valid 2-round Z-stabilizer circuit (pre-flight `PASS` in `6.63 ms`): **`98.14%`** quiet syndrome (`1,005 / 1,024` shots) and `99.51%` data survival.
+    - Corrupted reset/basis circuit (pre-flight `BLOCKED` in `2.34 ms`): collapsed to **`46.09%`** quiet syndrome (`52.93%` defect rate) on hardware.
+  - **Artifacts:** [Physical QPU Receipt](https://github.com/kleitonbernardino-lab/qiskit-neat-fold/blob/main/PROVA_FISICA_QPU_HERON_R2.md) | [Interactive Estimator](https://qiskit-neat-fold.vercel.app)
 
 ---
 
-### ⚡ Rapid Open-Source Resolution
-Available for high-priority protocol issues, bounty issues, and critical infrastructure bugs across the Stellar, Rust, and TypeScript ecosystems.
-- **Turnaround:** Typically under 2 hours from maintainer assignment to verified clean PR.
-- **Assurance:** 100% test pass rate with reproducible local reproduction and CI verification.
+### Systems, Protocols & Backend Engineering
+- **Smart Contracts & Web3 Infrastructure:** Soroban smart contracts (`soroban-sdk`, `no_std`, state TTL lifecycle, ledger footprinting), Stellar Horizon/RPC integrations, and multi-auth verification.
+- **High-Reliability Backends:** Bounded pagination, LRU rate limiting, idempotent transactional state machines, and deterministic regression test suites in `Go`, `Rust`, `TypeScript`, and `Python`.
 
 ---
-*Open for collaboration on decentralized protocols, Web3 infrastructure, and systems engineering.*
+
+*Open to technical collaboration in quantum error correction, compiler verification, and systems infrastructure — [kleitonbernardino-lab.github.io](https://kleitonbernardino-lab.github.io).*
