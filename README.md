@@ -1,7 +1,7 @@
 # Kleiton Bernardino
 
-**Frontier AI Architect & Quantum Systems Engineer**  
-Architecting autonomous multi-agent systems (`Genesis AIOS`), static AST security compilers, pre-flight quantum verification tooling (`Qiskit`, `Stim`, `IBM Quantum`), and deterministic protocol infrastructure (`Rust`, `Go`, `TypeScript`, `Python`, `C++17`).
+**Systems, Quantum Software & Protocol Engineer**  
+Building high-reliability software across **Python, C++17, Rust, Go, and TypeScript** — spanning quantum control & error-correction tooling (`NVIDIA/cudaq-pulse`, `Qiskit`, `Stim`), static AST analysis, distributed backends, and Web3 protocol engineering (`Solana`, `Soroban/Stellar`).
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-GitHub%20Pages-0f172a?style=flat-square)](https://kleitonbernardino-lab.github.io)
 [![X / Twitter](https://img.shields.io/badge/X-@Gambit__90-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/Gambit_90)
@@ -10,34 +10,36 @@ Architecting autonomous multi-agent systems (`Genesis AIOS`), static AST securit
 
 ---
 
-### 🔬 Core Specializations
+### Core Engineering Areas
 
-- **Autonomous Multi-Agent Systems & Frontier AI:** Deterministic orchestration frameworks, Socratic verification engines ($\mathcal{V}_{\text{op}} = 1.0$), and clean-room memory architectures under strict thermodynamic resource constraints.
-- **AST Security Compilers & Static Analysis:** Automated syntax-tree pattern detectors targeting CWE-502 (Insecure Deserialization), CWE-78 (OS Command Injection), CWE-94 (Dynamic Execution), and smart contract state bloat.
-- **Quantum Error Correction & Compiler Tooling:** Pre-flight stabilizer verification, topological $R_{ZZ}(\theta)$ folding, and syndrome readout-conflict analysis screening circuits at $0.0\text{ RU}$ before QPU dispatch.
-- **Systems & Smart Contract Engineering:** `no_std` Soroban smart contracts on Stellar, deterministic state machines, bounded memory layouts, and high-concurrency microservices.
+- **Quantum Control, Compilers & QEC Tooling (`Python`, `C++17`, `Qiskit`, `Stim`, `CUDA-Q`):** Hardware-aware circuit transpilation, topological $R_{ZZ}(\theta)$ folding, stabilizer syndrome verification, and pulse-level validation on 156-qubit IBM Heron r2 hardware.
+- **Systems, Performance & Static Analysis (`C++17`, `Go`, `Rust`):** AST-based static security analysis (CWE-78 / CWE-94 / CWE-502), deterministic state machines, bounded-memory data structures, and low-latency native extensions.
+- **Distributed Backends & Web3 Protocols (`Rust / Soroban`, `TypeScript`, `Solana`):** `no_std` smart contracts with milestone-based escrow, schema/hash registries, idempotent API pipelines, and automated regression suites.
 
 ---
 
-### 🚀 Flagship Open-Source Architectures
+### Verified Open-Source Contributions & Projects
 
-#### 1. [`qiskit-neat-fold`](https://github.com/kleitonbernardino-lab/qiskit-neat-fold) — Pre-Flight Quantum Noise & Conflict Compiler
+#### 1. [`NVIDIA/cudaq-pulse`](https://github.com/NVIDIA/cudaq-pulse) — Merged Core & Documentation Contributions (`Python` / `Sphinx`)
+- **PR [#438](https://github.com/NVIDIA/cudaq-pulse/pull/438) (Merged):** Input validation rejecting out-of-range readout efficiencies and assignment errors (`[0, 1]`) at quantum system construction time.
+- **PR [#439](https://github.com/NVIDIA/cudaq-pulse/pull/439) (Merged):** Single-pass finiteness validation for readout frequency, dispersive shift, and linewidth parameters without hot-path overhead.
+- **PR [#445](https://github.com/NVIDIA/cudaq-pulse/pull/445) (Merged):** Technical documentation glossary aligned with guide/code definitions and Sphinx search-ranking safeguards (`CompiledKernel.lower`).
+
+#### 2. [`qiskit-neat-fold`](https://github.com/kleitonbernardino-lab/qiskit-neat-fold) — Pre-Flight Quantum Noise & Angle-Folding Toolkit (`Python` / `Qiskit` / `Stim`)
 - **Hardware Verification (`156-qubit IBM Heron r2` — `ibm_kingston`, Job `dc5o8c6q4uuc73aajg9g`):**
   - Valid 2-round Z-stabilizer circuit (pre-flight `PASS` in `6.63 ms`): **`98.14%`** quiet syndrome (`1,005 / 1,024` shots) and `99.51%` data survival.
   - Corrupted reset/basis circuit (pre-flight `BLOCKED` in `2.34 ms`): collapsed to **`46.09%`** quiet syndrome (`52.93%` defect rate) on hardware.
 - **Artifacts:** [Physical QPU Receipt](https://github.com/kleitonbernardino-lab/qiskit-neat-fold/blob/main/PROVA_FISICA_QPU_HERON_R2.md) | [Interactive Estimator](https://qiskit-neat-fold.vercel.app)
 
-#### 2. Protocol & Web3 Smart Contracts
-- **[`aidline-contracts`](https://github.com/kleitonbernardino-lab/aidline-contracts) / [`contracts`](https://github.com/kleitonbernardino-lab/contracts):** High-reliability Soroban contracts in Rust featuring milestone-based cryptographic escrow, state TTL footprint management, and multi-auth authorization guards.
-- **[`kinlock-registry`](https://github.com/kleitonbernardino-lab/kinlock-registry):** Schema verification and on-chain hash validation registry for trusted payees.
-
-#### 3. Production Integrations
-- **[`raycast-multi-translate`](https://github.com/kleitonbernardino-lab/raycast-multi-translate):** High-performance extension in TypeScript with bounded concurrent fan-out and resilient fallback pipelines.
+#### 3. Polyglot Systems, Protocols & Developer Tooling (`Rust`, `Go`, `TypeScript`)
+- **[`kinlock-registry`](https://github.com/kleitonbernardino-lab/kinlock-registry) (`TypeScript`):** Public payee registry with schema validation and on-chain hash verification.
+- **[`aidline-contracts`](https://github.com/kleitonbernardino-lab/aidline-contracts) (`Rust / Soroban`):** Milestone-based escrow smart contracts with strict authorization and TTL footprint safety.
+- **[`xe`](https://github.com/kleitonbernardino-lab/xe) (`Go`):** Layer-1 decentralized compute & networking protocol contributions (bounded pagination, LRU rate limiting, PoW difficulty bounds).
+- **[`raycast-multi-translate`](https://github.com/kleitonbernardino-lab/raycast-multi-translate) (`TypeScript`):** Concurrent multi-provider translation extension with resilient fallback handling.
 
 ---
 
-### 🌐 Connect & Verification
+### Connect
+- **Portfolio:** [kleitonbernardino-lab.github.io](https://kleitonbernardino-lab.github.io)
 - **X (Twitter):** [@Gambit_90](https://x.com/Gambit_90)
-- **Technical Portfolio:** [kleitonbernardino-lab.github.io](https://kleitonbernardino-lab.github.io)
 - **Company:** [GenesiX S.A.](https://genesixsa.com.br)
-- **PGP & Identity:** Verified on-chain across Solana, Stellar & GitHub ecosystems.
