@@ -39,7 +39,8 @@ Building high-reliability software across **Python, C++17, Rust, Go, and TypeScr
   - Corrupted reset/basis circuit (pre-flight `BLOCKED` in `2.34 ms`): collapsed to **`46.09%`** quiet syndrome (`52.93%` defect rate) on hardware.
 - **Artifacts:** [Physical QPU Receipt](https://github.com/kleitonbernardino-lab/qiskit-neat-fold/blob/main/PROVA_FISICA_QPU_HERON_R2.md) | [Interactive Estimator](https://qiskit-neat-fold.vercel.app)
 
-#### 4. Polyglot Systems, Protocols & Developer Tooling (`Rust`, `Go`, `TypeScript`)
+#### 4. Polyglot Systems, Protocols & Developer Tooling (`Rust`, `Go`, `TypeScript`, `Python`)
+- **[`soltail-guard`](https://github.com/kleitonbernardino-lab/soltail-guard) (`Python` / `Go` / `TypeScript` / `Solana`):** Deterministic Solana long-tail token forensics, verifiable cryptographic receipts (`RFC 8785 JCS + Ed25519`), cross-runtime multi-engine verifiers (`verifier-go/` `<40ms`, `sdk/ts/`), and live MCP AI Agent integration. [Live App](https://soltail-guard.vercel.app) | [Demo Video](https://github.com/kleitonbernardino-lab/soltail-guard)
 - **[`kinlock-registry`](https://github.com/kleitonbernardino-lab/kinlock-registry) (`TypeScript`):** Public payee registry with schema validation and on-chain hash verification.
 - **[`aidline-contracts`](https://github.com/kleitonbernardino-lab/aidline-contracts) (`Rust / Soroban`):** Milestone-based escrow smart contracts with strict authorization and TTL footprint safety.
 - **[`xe`](https://github.com/kleitonbernardino-lab/xe) (`Go`):** Layer-1 decentralized compute & networking protocol contributions (bounded pagination, LRU rate limiting, PoW difficulty bounds).
