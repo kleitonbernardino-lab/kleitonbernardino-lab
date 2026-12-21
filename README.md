@@ -21,7 +21,7 @@ I work where software stops being abstract: quantum pulses on real hardware, con
 | Bronze & Silver in 3 verified NVIDIA challenges | [#185](https://github.com/NVIDIA/cudaq-pulse/issues/185) · [#186](https://github.com/NVIDIA/cudaq-pulse/issues/186) · [#187](https://github.com/NVIDIA/cudaq-pulse/issues/187), listed via [PR #1143](https://github.com/NVIDIA/cudaq-pulse/pull/1143) |
 | Circuit verified on 156-qubit IBM Heron r2 | [QPU receipt](https://github.com/kleitonbernardino-lab/qiskit-neat-fold/blob/main/PROVA_FISICA_QPU_HERON_R2.md) (`38/38` strict `-W error` tests across Python 3.10–3.12) |
 | C++17 lock-free SPSC queue & 64-bit SimHash filter | [cpp17-simhash-ringbuf](https://github.com/kleitonbernardino-lab/cpp17-simhash-ringbuf) (`g++` & `clang++` `-Werror` CI · `336.02 Mops/s`) |
-| Hybrid post-quantum KEM (`X25519 + ML-KEM-768` FIPS 203) | [pqc-hybrid-kem-handshake](https://github.com/kleitonbernardino-lab/pqc-hybrid-kem-handshake) (Node 22 CI · KAT & fail-closed tamper tests) |
+| Hybrid post-quantum KEM (`X25519 + ML-KEM-768` FIPS 203) | [pqc-hybrid-kem-handshake](https://github.com/kleitonbernardino-lab/pqc-hybrid-kem-handshake) (Node 22 CI · determinism & fail-closed tamper tests) |
 | 8 own public projects, all with green CI & SPDX licenses | Repositories below — Apache-2.0 / BSD-3-Clause / MIT |
 
 <picture>
@@ -62,9 +62,9 @@ I work where software stops being abstract: quantum pulses on real hardware, con
   <img src="assets/svg/header-systems-dark.svg" width="100%" alt="03 — Systems and protocols" />
 </picture>
 
-- **[soltail-guard](https://github.com/kleitonbernardino-lab/soltail-guard)** (`Python` / `Go` / `TypeScript` / `Solana`, MIT, [v2.1.0](https://github.com/kleitonbernardino-lab/soltail-guard/releases/tag/v2.1.0)) — my own project: deterministic Solana SPL & Token-2022 long-tail forensics with verifiable cryptographic receipts (RFC 8785 JCS + Ed25519) and cross-runtime verifiers. [Live app](https://soltail-guard.vercel.app)
+- **[soltail-guard](https://github.com/kleitonbernardino-lab/soltail-guard)** (`Python` / `Go` / `TypeScript` / `Solana`, MIT, `v2.1.0`) — my own project: deterministic Solana SPL & Token-2022 long-tail forensics with verifiable cryptographic receipts (RFC 8785 JCS + Ed25519) and cross-runtime verifiers. [Live app](https://soltail-guard.vercel.app)
 - **[cpp17-simhash-ringbuf](https://github.com/kleitonbernardino-lab/cpp17-simhash-ringbuf)** (`C++17` / `CMake`, Apache-2.0) — my own module: zero-dependency cache-line-aligned lock-free SPSC ring buffer (`336.02 Mops/s`) and deterministic 64-bit Charikar SimHash sliding near-duplicate filter, compiled under `g++` and `clang++` with `-Wall -Wextra -Wpedantic -Werror`.
-- **[pqc-hybrid-kem-handshake](https://github.com/kleitonbernardino-lab/pqc-hybrid-kem-handshake)** (`TypeScript` / `Node.js 22`, MIT) — educational reference demo: fail-closed `X25519 + ML-KEM-768` (NIST FIPS 203) hybrid post-quantum key encapsulation handshake using `node:crypto` and `@noble/post-quantum` with transcript-bound `HKDF-SHA256` combiner, KAT seed vectors, and tamper tests (`4.08 ms` full round-trip).
+- **[pqc-hybrid-kem-handshake](https://github.com/kleitonbernardino-lab/pqc-hybrid-kem-handshake)** (`TypeScript` / `Node.js 22`, MIT) — educational reference demo: fail-closed `X25519 + ML-KEM-768` (NIST FIPS 203) hybrid post-quantum key encapsulation handshake using `node:crypto` and `@noble/post-quantum` with transcript-bound `HKDF-SHA256` combiner, deterministic seed checks, and tamper tests (`4.08 ms` full round-trip).
 
 Contributions to third-party projects — forks, not my own repositories:
 
@@ -138,7 +138,7 @@ Receipts: [cpp17-simhash-ringbuf](https://github.com/kleitonbernardino-lab/cpp17
 
 ### Web3 security & protocol forensics — strength: proven in own product
 Deterministic token forensics, cryptographic receipts (RFC 8785 JCS + Ed25519), cross-runtime verification in Python, Go, and TypeScript.
-Receipts: [soltail-guard](https://github.com/kleitonbernardino-lab/soltail-guard) [v2.1.0](https://github.com/kleitonbernardino-lab/soltail-guard/releases/tag/v2.1.0), [live app](https://soltail-guard.vercel.app).
+Receipts: [soltail-guard](https://github.com/kleitonbernardino-lab/soltail-guard) `v2.1.0`, [live app](https://soltail-guard.vercel.app).
 
 ### Work with me
 - Direct email: [kleiton@genesixsa.com.br](mailto:kleiton@genesixsa.com.br)
