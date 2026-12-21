@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="84" viewBox="0 0 1000 84" role="img" aria-label="01 Quantum — pulse level, verified">
+<rect width="1000" height="84" rx="12" fill="#161b22"/>
+<text x="32" y="52" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#f59e0b">01</text>
+<text x="96" y="40" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="21" font-weight="600" fill="#e6edf3">Quantum — pulse level, verified</text>
+<text x="96" y="64" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#8b949e">NVIDIA CUDA-Q Pulse · Qiskit · Stim · IBM Quantum hardware</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-label="Kleiton Bernardino — Systems, Quantum Software, Robotics and Protocol Engineer">
+<rect width="1000" height="240" rx="16" fill="#ffffff"/>
+<rect width="1000" height="240" rx="16" fill="none" stroke="#57606a" stroke-opacity="0.35"/>
+<text x="48" y="78" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="44" font-weight="700" fill="#1f2328">Kleiton Bernardino</text>
+<text x="48" y="114" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="20" fill="#f59e0b">Systems · Quantum Software · Robotics · Protocols</text>
+<text x="48" y="148" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" fill="#57606a">Co-Founder &amp; Chief Systems Architect at GenesiX — Paulista, PE, Brazil</text>
+<text x="48" y="176" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" fill="#57606a">I build the layer where software meets the physical system, and I verify it.</text>
+<polyline points="48,212 300,212 330,182 360,212 560,212 590,196 620,212 952,212" fill="none" stroke="#38bdf8" stroke-width="2.5"/>
+<circle r="5" fill="#f59e0b"><animateMotion dur="6s" repeatCount="indefinite" path="M48,212 L300,212 L330,182 L360,212 L560,212 L590,196 L620,212 L952,212"/></circle>
+<circle cx="922" cy="56" r="6" fill="#f59e0b"><animate attributeName="opacity" values="1;0.3;1" dur="2.4s" repeatCount="indefinite"/></circle>
+</svg>
