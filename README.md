@@ -127,7 +127,7 @@ Receipts: Node 22 TypeScript SDK + Go cross-verifier in [soltail-guard](https://
 
 ### Web3 security & protocol forensics — strength: proven in own product
 Deterministic token forensics, cryptographic receipts (RFC 8785 JCS + Ed25519), cross-runtime verification in Python, Go and TypeScript.
-Receipts: [soltail-guard](https://github.com/kleitonbernardino-lab/soltail-guard) v2.1.1, [live app](https://soltail-guard.vercel.app).
+Receipts: [soltail-guard](https://github.com/kleitonbernardino-lab/soltail-guard) v2.1, [live app](https://soltail-guard.vercel.app).
 
 ### Work with me
 - Portfolio: [kleitonbernardino-lab.github.io](https://kleitonbernardino-lab.github.io)
@@ -135,10 +135,3 @@ Receipts: [soltail-guard](https://github.com/kleitonbernardino-lab/soltail-guard
 - X: [@Gambit_90](https://x.com/Gambit_90)
 
 
----
-
-### Connect
-
-- **Portfolio:** [kleitonbernardino-lab.github.io](https://kleitonbernardino-lab.github.io)
-- **Company:** [GenesiX S.A.](https://genesixsa.com.br)
-- **X (Twitter):** [@Gambit_90](https://x.com/Gambit_90)
