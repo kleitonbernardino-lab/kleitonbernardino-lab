@@ -9,7 +9,6 @@
 <p align="center">
   <a href="https://kleitonbernardino-lab.github.io"><img src="https://img.shields.io/badge/Portfolio-GitHub%20Pages-0f172a?style=flat-square" alt="Portfolio" /></a>
   <a href="https://genesixsa.com.br"><img src="https://img.shields.io/badge/GenesiX-genesixsa.com.br-f59e0b?style=flat-square" alt="GenesiX" /></a>
-  <a href="https://x.com/Gambit_90"><img src="https://img.shields.io/badge/X-@Gambit__90-000000?style=flat-square&logo=x&logoColor=white" alt="X / Twitter" /></a>
   <a href="https://github.com/kleitonbernardino-lab/qiskit-neat-fold/actions"><img src="https://img.shields.io/github/actions/workflow/status/kleitonbernardino-lab/qiskit-neat-fold/ci.yml?branch=main&label=qiskit-neat-fold%20CI&style=flat-square" alt="qiskit-neat-fold CI" /></a>
 </p>
 
@@ -50,9 +49,9 @@ I work where software stops being abstract: quantum pulses on real hardware, con
 </picture>
 
 - **[mujoco-capsule-box-derivative](https://github.com/kleitonbernardino-lab/mujoco-capsule-box-derivative)** (`Python` / `MuJoCo`, Apache-2.0): exact analytical contact derivatives and geometric contact Jacobians for capsule-box pairs in [Google DeepMind MuJoCo](https://github.com/google-deepmind/mujoco) — 2.8x over numerical finite differencing, no loss of contact-normal stability.
+- **[mink-oscbf](https://github.com/kleitonbernardino-lab/mink-oscbf)** (`Python` / `Mink`, Apache-2.0): Operational Space Control Barrier Functions for differential inverse kinematics in [mink](https://github.com/kevinzakka/mink), Kevin Zakka's MuJoCo IK library (a port of Stéphane Caron's pink) — task-space invariance sets mapped to convex QP inequalities at >450 Hz.
 - **[drake-formal-cbf](https://github.com/kleitonbernardino-lab/drake-formal-cbf)** (`Python` / `Drake`, BSD-3-Clause): formal safety verification and certificate generation for Control Barrier Functions in [MIT Drake](https://github.com/RobotLocomotion/drake), via Sum-of-Squares optimization and differential Riccati verification.
 - **[lerobot-keyframe-distillation](https://github.com/kleitonbernardino-lab/lerobot-keyframe-distillation)** (`Python` / `LeRobot`, Apache-2.0): dynamic keyframe distillation for [Hugging Face LeRobot](https://github.com/huggingface/lerobot) teleoperation datasets — 78.4% less storage, 100% of contact-phase transitions preserved.
-- **[mink-oscbf](https://github.com/kleitonbernardino-lab/mink-oscbf)** (`Python` / `Mink`, Apache-2.0): Operational Space Control Barrier Functions for differential inverse kinematics in [mink](https://github.com/kevinzakka/mink), Kevin Zakka's MuJoCo IK library (a port of Stéphane Caron's pink) — task-space invariance sets mapped to convex QP inequalities at >450 Hz.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/svg/header-systems-dark.svg" />
@@ -132,6 +131,5 @@ Receipts: [soltail-guard](https://github.com/kleitonbernardino-lab/soltail-guard
 ### Work with me
 - Portfolio: [kleitonbernardino-lab.github.io](https://kleitonbernardino-lab.github.io)
 - Company: [GenesiX S.A.](https://genesixsa.com.br)
-- X: [@Gambit_90](https://x.com/Gambit_90)
 
 
