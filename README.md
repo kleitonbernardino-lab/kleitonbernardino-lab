@@ -73,7 +73,9 @@ Contributions to third-party projects — forks, not my own repositories:
 
 ## 04 — Languages, with receipts
 
-Public authored code only — own repositories plus external PR additions, counted by extension. Forks alone do not count. Full interactive breakdown, with a proof link per language: [languages page](https://kleitonbernardino-lab.github.io/languages.html).
+Zero trust, yet seeking trust — so every claim here is labeled by level: **(1) publicly verifiable**, anyone can click and check; **(2) private, attested in aggregate** by GitHub's own language metadata, no content explorable; **(3) local, declared by me**, work that never leaves my machine, shown only as aggregate I approve. Declared is never dressed as verified.
+
+This chart is level 1 only: public authored code — own repositories plus external PR additions, counted by extension. Forks alone do not count. Full interactive breakdown, with a proof link per language: [languages page](https://kleitonbernardino-lab.github.io/languages.html).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/svg/languages-dark.svg" />
