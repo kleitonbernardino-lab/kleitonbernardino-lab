@@ -1,4 +1,4 @@
-<!-- Profile structure: self-hosted animated SVGs (assets/svg/, dark/light via <picture>), numbered sections 01 Quantum / 02 Robotics / 03 Systems, proof table up top. Elastic by design: add a proof row, a project bullet, or a numbered section + header SVG pair without touching the rest. Every claim links to its receipt. -->
+<!-- Profile structure: self-hosted animated SVGs (assets/svg/, dark/light via <picture>), numbered sections 01 Quantum / 02 Robotics / 03 Systems / 04 Languages / 05 Services, proof table up top. Elastic by design: every claim links to its receipt. -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/svg/hero-dark.svg" />
@@ -9,17 +9,20 @@
 <p align="center">
   <a href="https://kleitonbernardino-lab.github.io"><img src="https://img.shields.io/badge/Portfolio-GitHub%20Pages-0f172a?style=flat-square" alt="Portfolio" /></a>
   <a href="https://genesixsa.com.br"><img src="https://img.shields.io/badge/GenesiX-genesixsa.com.br-f59e0b?style=flat-square" alt="GenesiX" /></a>
+  <a href="mailto:kleiton@genesixsa.com.br"><img src="https://img.shields.io/badge/Contact-kleiton%40genesixsa.com.br-1e293b?style=flat-square" alt="Email Kleiton Bernardino" /></a>
   <a href="https://github.com/kleitonbernardino-lab/qiskit-neat-fold/actions"><img src="https://img.shields.io/github/actions/workflow/status/kleitonbernardino-lab/qiskit-neat-fold/ci.yml?branch=main&label=qiskit-neat-fold%20CI&style=flat-square" alt="qiskit-neat-fold CI" /></a>
 </p>
 
-I work where software stops being abstract: quantum pulses on real hardware, contact Jacobians in a physics engine, safety certificates a controller can actually enforce. My rule is simple — if I claim it, there is a receipt: a merged PR, a verified challenge, a job ID, a test that ran. AI is one of my tools; the engineering judgment, and the responsibility, are mine.
+I work where software stops being abstract: quantum pulses on real hardware, contact Jacobians in a physics engine, safety certificates a controller can actually enforce, lock-free queues and hybrid post-quantum handshakes with deterministic tests. My rule is simple — if I claim it, there is a receipt: a merged PR, a verified challenge, a job ID, a test that ran. AI is one of my tools; the engineering judgment, and the responsibility, are mine.
 
 | Proof, not adjectives | Where to check |
 |---|---|
 | 4 merged PRs in NVIDIA CUDA-Q Pulse | [#438](https://github.com/NVIDIA/cudaq-pulse/pull/438) · [#439](https://github.com/NVIDIA/cudaq-pulse/pull/439) · [#445](https://github.com/NVIDIA/cudaq-pulse/pull/445) · [#1101](https://github.com/NVIDIA/cudaq-pulse/pull/1101) |
 | Bronze & Silver in 3 verified NVIDIA challenges | [#185](https://github.com/NVIDIA/cudaq-pulse/issues/185) · [#186](https://github.com/NVIDIA/cudaq-pulse/issues/186) · [#187](https://github.com/NVIDIA/cudaq-pulse/issues/187), listed via [PR #1143](https://github.com/NVIDIA/cudaq-pulse/pull/1143) |
-| Circuit verified on 156-qubit IBM Heron r2 | [QPU receipt](https://github.com/kleitonbernardino-lab/qiskit-neat-fold/blob/main/PROVA_FISICA_QPU_HERON_R2.md) |
-| 6 own public projects, all with recognized licenses | Repositories below — Apache-2.0 / BSD-3-Clause / MIT |
+| Circuit verified on 156-qubit IBM Heron r2 | [QPU receipt](https://github.com/kleitonbernardino-lab/qiskit-neat-fold/blob/main/PROVA_FISICA_QPU_HERON_R2.md) (`38/38` strict `-W error` tests across Python 3.10–3.12) |
+| C++17 lock-free SPSC queue & 64-bit SimHash filter | [cpp17-simhash-ringbuf](https://github.com/kleitonbernardino-lab/cpp17-simhash-ringbuf) (`g++` & `clang++` `-Werror` CI · `336.02 Mops/s`) |
+| Hybrid post-quantum KEM (`X25519 + ML-KEM-768` FIPS 203) | [pqc-hybrid-kem-handshake](https://github.com/kleitonbernardino-lab/pqc-hybrid-kem-handshake) (Node 22 CI · KAT & fail-closed tamper tests) |
+| 8 own public projects, all with green CI & SPDX licenses | Repositories below — Apache-2.0 / BSD-3-Clause / MIT |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/svg/header-quantum-dark.svg" />
@@ -40,7 +43,7 @@ I work where software stops being abstract: quantum pulses on real hardware, con
 
 </details>
 
-**[qiskit-neat-fold](https://github.com/kleitonbernardino-lab/qiskit-neat-fold)** — pre-flight quantum noise & angle-folding toolkit (`Python` / `Qiskit` / `Stim`, MIT). Verified on 156-qubit IBM Heron r2 (`ibm_kingston`): valid circuit passed pre-flight in 6.63 ms and ran at 98.14% quiet syndrome (1,005/1,024 shots); a corrupted circuit was blocked in 2.34 ms and collapsed to 46.09% on hardware. [Physical QPU receipt](https://github.com/kleitonbernardino-lab/qiskit-neat-fold/blob/main/PROVA_FISICA_QPU_HERON_R2.md) · [Interactive estimator](https://qiskit-neat-fold.vercel.app)
+**[qiskit-neat-fold](https://github.com/kleitonbernardino-lab/qiskit-neat-fold)** — pre-flight quantum attenuation, fractional `RZZ` angle canonicalization & static stabilizer syndrome determinism toolkit (`Python` / `Qiskit`, MIT, `38/38` `-W error` tests). Verified on 156-qubit IBM Heron r2 (`ibm_kingston`): valid 2-round stabilizer passed `SyndromeDeterminismVerifier` at 0.0 RU and ran at 98.14% quiet syndrome (`1,005/1,024` shots, `98.83%` joint two-qubit data survival); a corrupted reset/basis circuit was blocked (`BLOCKED: NON_DETERMINISTIC_DETECTOR`) and collapsed to 46.09% quiet syndrome (`53.91%` defect rate) on hardware. [Physical QPU receipt](https://github.com/kleitonbernardino-lab/qiskit-neat-fold/blob/main/PROVA_FISICA_QPU_HERON_R2.md) · [Interactive estimator](https://qiskit-neat-fold.vercel.app)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/svg/header-robotics-dark.svg" />
@@ -48,10 +51,10 @@ I work where software stops being abstract: quantum pulses on real hardware, con
   <img src="assets/svg/header-robotics-dark.svg" width="100%" alt="02 — Robotics and formal control" />
 </picture>
 
-- **[mujoco-capsule-box-derivative](https://github.com/kleitonbernardino-lab/mujoco-capsule-box-derivative)** (`Python` / `MuJoCo`, Apache-2.0): exact analytical contact derivatives and geometric contact Jacobians for capsule-box pairs in [Google DeepMind MuJoCo](https://github.com/google-deepmind/mujoco) — 2.8x over numerical finite differencing, no loss of contact-normal stability.
-- **[mink-oscbf](https://github.com/kleitonbernardino-lab/mink-oscbf)** (`Python` / `Mink`, Apache-2.0): Operational Space Control Barrier Functions for differential inverse kinematics in [mink](https://github.com/kevinzakka/mink), Kevin Zakka's MuJoCo IK library (a port of Stéphane Caron's pink) — task-space invariance sets mapped to convex QP inequalities at >450 Hz.
-- **[drake-formal-cbf](https://github.com/kleitonbernardino-lab/drake-formal-cbf)** (`Python` / `Drake`, BSD-3-Clause): formal safety verification and certificate generation for Control Barrier Functions in [MIT Drake](https://github.com/RobotLocomotion/drake), via Sum-of-Squares optimization and differential Riccati verification.
-- **[lerobot-keyframe-distillation](https://github.com/kleitonbernardino-lab/lerobot-keyframe-distillation)** (`Python` / `LeRobot`, Apache-2.0): dynamic keyframe distillation for [Hugging Face LeRobot](https://github.com/huggingface/lerobot) teleoperation datasets — 78.4% less storage, 100% of contact-phase transitions preserved.
+- **[mujoco-capsule-box-derivative](https://github.com/kleitonbernardino-lab/mujoco-capsule-box-derivative)** (`Python` / `MuJoCo`, Apache-2.0): analytical contact Jacobians and exact $C^1$ odd-symmetric mollified capsule-box contact normal derivatives for [Google DeepMind MuJoCo](https://github.com/google-deepmind/mujoco) workflows — ~1.9x faster than geometry-only 6-point centered finite differencing (`< 1e-6` parity across faces, edges, corners, and transition bands).
+- **[mink-oscbf](https://github.com/kleitonbernardino-lab/mink-oscbf)** (`Python` / `mink`, Apache-2.0): Operational Space Control Barrier Functions with closed-form 6-DOF Jacobian and fail-closed QP inequalities for differential inverse kinematics in [mink](https://github.com/kevinzakka/mink) at >500 Hz.
+- **[drake-formal-cbf](https://github.com/kleitonbernardino-lab/drake-formal-cbf)** (`Python` / `Drake`, BSD-3-Clause): prescribed-stability backward Differential Riccati Equation (DRE) Lyapunov contraction and High-Order Control Barrier Function certificate exporter for [MIT Drake](https://github.com/RobotLocomotion/drake) manipulator trajectories.
+- **[lerobot-keyframe-distillation](https://github.com/kleitonbernardino-lab/lerobot-keyframe-distillation)** (`Python` / `LeRobot`, Apache-2.0): vectorized keyframe distillation (including stationary discrete apex reversals) and tactile-free contact-stall grasp verification for [Hugging Face LeRobot](https://github.com/huggingface/lerobot) teleoperation streams.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/svg/header-systems-dark.svg" />
@@ -59,7 +62,9 @@ I work where software stops being abstract: quantum pulses on real hardware, con
   <img src="assets/svg/header-systems-dark.svg" width="100%" alt="03 — Systems and protocols" />
 </picture>
 
-- **[soltail-guard](https://github.com/kleitonbernardino-lab/soltail-guard)** (`Python` / `Go` / `TypeScript` / `Solana`, MIT) — my own project: deterministic Solana long-tail token forensics with verifiable cryptographic receipts (RFC 8785 JCS + Ed25519) and cross-runtime verifiers. [Live app](https://soltail-guard.vercel.app)
+- **[soltail-guard](https://github.com/kleitonbernardino-lab/soltail-guard)** (`Python` / `Go` / `TypeScript` / `Solana`, MIT, [v2.1.0](https://github.com/kleitonbernardino-lab/soltail-guard/releases/tag/v2.1.0)) — my own project: deterministic Solana SPL & Token-2022 long-tail forensics with verifiable cryptographic receipts (RFC 8785 JCS + Ed25519) and cross-runtime verifiers. [Live app](https://soltail-guard.vercel.app)
+- **[cpp17-simhash-ringbuf](https://github.com/kleitonbernardino-lab/cpp17-simhash-ringbuf)** (`C++17` / `CMake`, Apache-2.0) — my own module: zero-dependency cache-line-aligned lock-free SPSC ring buffer (`336.02 Mops/s`) and deterministic 64-bit Charikar SimHash sliding near-duplicate filter, compiled under `g++` and `clang++` with `-Wall -Wextra -Wpedantic -Werror`.
+- **[pqc-hybrid-kem-handshake](https://github.com/kleitonbernardino-lab/pqc-hybrid-kem-handshake)** (`TypeScript` / `Node.js 22`, MIT) — educational reference demo: fail-closed `X25519 + ML-KEM-768` (NIST FIPS 203) hybrid post-quantum key encapsulation handshake using `node:crypto` and `@noble/post-quantum` with transcript-bound `HKDF-SHA256` combiner, KAT seed vectors, and tamper tests (`4.08 ms` full round-trip).
 
 Contributions to third-party projects — forks, not my own repositories:
 
@@ -79,31 +84,38 @@ This chart is level 1 only: public authored code — own repositories plus exter
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/svg/languages-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/svg/languages-light.svg" />
-  <img src="assets/svg/languages-dark.svg" width="100%" alt="Public authored code by language: TypeScript 12,615 lines, Python 11,967, Lateralus 3,724, JavaScript 2,441, Go 1,913, plus smaller amounts of SQL, HTML, CSS, Solidity, Rust and Shell. Total 33,024 lines." />
+  <img src="assets/svg/languages-dark.svg" width="100%" alt="Public authored code by language: TypeScript 13,091 lines, Python 12,744, Lateralus 3,724, JavaScript 2,441, Go 1,913, C++ 466, plus HTML, SQL, CSS, Solidity, Rust and Shell. Total 34,776 lines across 12 languages." />
 </picture>
 
 | Language | Lines | Share | Where it is proven |
 |---|---:|---:|---|
-| TypeScript | 12,615 | 38.2% | own 238 · merged +0 · open +11,689 · closed +688 |
-| Python | 11,967 | 36.2% | own 9,663 · merged +618 · open +1,604 · closed +82 |
-| Lateralus (.ltl) | 3,724 | 11.3% | own 0 · merged +0 · open +3,724 · closed +0 |
-| JavaScript | 2,441 | 7.4% | own 43 · merged +0 · open +1,994 · closed +404 |
-| Go | 1,913 | 5.8% | own 385 · merged +0 · open +538 · closed +990 |
+| TypeScript | 13,091 | 37.6% | own 714 · merged +0 · open +11,689 · closed +688 |
+| Python | 12,744 | 36.6% | own 10,440 · merged +618 · open +1,604 · closed +82 |
+| Lateralus (.ltl) | 3,724 | 10.7% | own 0 · merged +0 · open +3,724 · closed +0 |
+| JavaScript | 2,441 | 7.0% | own 43 · merged +0 · open +1,994 · closed +404 |
+| Go | 1,913 | 5.5% | own 385 · merged +0 · open +538 · closed +990 |
+| C++ | 466 | 1.3% | own 466 · merged +0 · open +0 · closed +0 |
+| HTML | 177 | 0.5% | own 133 · merged +0 · open +44 · closed +0 |
 | SQL | 144 | 0.4% | own 0 · merged +0 · open +144 · closed +0 |
-| HTML | 144 | 0.4% | own 100 · merged +0 · open +44 · closed +0 |
 | CSS | 46 | 0.1% | own 0 · merged +0 · open +46 · closed +0 |
-| Solidity | 17 | 0.1% | own 0 · merged +0 · open +0 · closed +17 |
+| Solidity | 17 | 0.0% | own 0 · merged +0 · open +0 · closed +17 |
 | Rust | 12 | 0.0% | own 0 · merged +0 · open +0 · closed +12 |
 | Shell | 1 | 0.0% | own 0 · merged +0 · open +0 · closed +1 |
 
-Strongest receipts: Python merged at [NVIDIA/cudaq-pulse#1101](https://github.com/NVIDIA/cudaq-pulse/pull/1101); TypeScript in [gloam-labs/wraith#550](https://github.com/gloam-labs/wraith/pull/550) (open); JavaScript/Node.js CLI in [gloam-labs/wraith#538](https://github.com/gloam-labs/wraith/pull/538) (open) and the Node 22 SDK in [soltail-guard](https://github.com/kleitonbernardino-lab/soltail-guard); Go in [google/osv-scalibr#2732](https://github.com/google/osv-scalibr/pull/2732) (open) and soltail-guard's cross-runtime verifier.
+Strongest receipts: Python merged at [NVIDIA/cudaq-pulse#1101](https://github.com/NVIDIA/cudaq-pulse/pull/1101) and 6 own scientific/verification repos; C++17 in [cpp17-simhash-ringbuf](https://github.com/kleitonbernardino-lab/cpp17-simhash-ringbuf) (`g++`/`clang++` `-Werror` CI); TypeScript in [pqc-hybrid-kem-handshake](https://github.com/kleitonbernardino-lab/pqc-hybrid-kem-handshake) (Node 22 CI), [soltail-guard](https://github.com/kleitonbernardino-lab/soltail-guard), and [gloam-labs/wraith#550](https://github.com/gloam-labs/wraith/pull/550) (open); JavaScript/Node.js CLI in [gloam-labs/wraith#538](https://github.com/gloam-labs/wraith/pull/538) (open); Go in [soltail-guard](https://github.com/kleitonbernardino-lab/soltail-guard) and [google/osv-scalibr#2732](https://github.com/google/osv-scalibr/pull/2732) (open).
 
 <details>
-<summary>Private work — aggregate only (3 private repositories, not explorable)</summary>
+<summary>Level 2 — Private work: GitHub-attested aggregate only (4 private repositories, not explorable)</summary>
 
-Language presence across my private repositories, published as an aggregate with no names and no content: Python 45.2% · TypeScript 32.0% · HTML 10.7% · JavaScript 7.6% · Rust 1.4% · Jupyter Notebook 0.9% · Other 0.8% · Cython 0.5% · C 0.4% · C++ 0.3% · CSS 0.3%.
+Language presence across my 4 private repositories, published as an aggregate with no names and no content: Python 33.9% · C++ 25.3% · TypeScript 24.1% · HTML 8.0% · JavaScript 5.7% · Rust 1.1% · Jupyter Notebook 0.7% · Cython 0.4% · C 0.3% · CSS 0.3% · Other 0.3%.
 
-Methodology: simple unweighted mean of the per-repository language percentages shown by GitHub, counting 0% where a language is absent — not byte-weighted, and never mixed with the public denominator above.
+Methodology: simple unweighted mean of the per-repository language percentages reported by GitHub, counting 0% where a language is absent — not byte-weighted, and never mixed with the public denominator above.
+</details>
+
+<details>
+<summary>Level 3 — Local offline reserve: declared by me (never uploaded)</summary>
+
+Core private architectures, databases, and local RAG workspaces remain strictly on local hardware and offline backup (`50,525` authored code files inventoried by metadata: Python 75.5%, JavaScript 23.8%, plus Rust, Go, TypeScript, C/C++17, SQL, and Shell). This level is explicitly self-declared — never counted in the verified chart above.
 </details>
 
 ---
@@ -113,23 +125,23 @@ Methodology: simple unweighted mean of the per-repository language percentages s
 I build where software meets physics and where correctness has to be proven, not promised. AI is one of my tools; the engineering judgment — and the responsibility for what ships — are mine. Every claim below links its receipt.
 
 ### Quantum software, pulse level — strength: proven externally
-Validation, pre-flight screening and pulse-level tooling for quantum SDKs and hardware pipelines.
+Validation, pre-flight screening, angle canonicalization, and pulse-to-QEC leakage tooling for quantum SDKs and hardware pipelines.
 Receipts: 4 merged PRs in [NVIDIA/cudaq-pulse](https://github.com/NVIDIA/cudaq-pulse/pull/1101), Bronze & Silver in 3 maintainer-verified challenges, [qiskit-neat-fold](https://github.com/kleitonbernardino-lab/qiskit-neat-fold) verified on a 156-qubit IBM Heron r2.
 
 ### Robotics & formal control — strength: proven in own projects
-Control Barrier Functions, analytical contact Jacobians, teleoperation dataset distillation — safety you can certify, not just simulate.
-Receipts: [mujoco-capsule-box-derivative](https://github.com/kleitonbernardino-lab/mujoco-capsule-box-derivative), [drake-formal-cbf](https://github.com/kleitonbernardino-lab/drake-formal-cbf), [lerobot-keyframe-distillation](https://github.com/kleitonbernardino-lab/lerobot-keyframe-distillation), [mink-oscbf](https://github.com/kleitonbernardino-lab/mink-oscbf) — all Apache-2.0/BSD-3-Clause, with tests and CI.
+Control Barrier Functions, prescribed-decay Riccati Lyapunov certificates, analytical contact Jacobians, and teleoperation dataset distillation — safety you can certify, not just simulate.
+Receipts: [mujoco-capsule-box-derivative](https://github.com/kleitonbernardino-lab/mujoco-capsule-box-derivative), [mink-oscbf](https://github.com/kleitonbernardino-lab/mink-oscbf), [drake-formal-cbf](https://github.com/kleitonbernardino-lab/drake-formal-cbf), [lerobot-keyframe-distillation](https://github.com/kleitonbernardino-lab/lerobot-keyframe-distillation) — all Apache-2.0/BSD-3-Clause, with Python 3.10–3.12 CI.
 
-### Systems, backends & AI infrastructure — strength: proven in volume, merges pending
-TypeScript/Node.js and Go services, indexers, CLIs, MCP bridges, deterministic verifiers. 33k lines of public authored code across 11 languages — explore it [by language, with receipts](https://kleitonbernardino-lab.github.io/languages.html).
-Receipts: Node 22 TypeScript SDK + Go cross-verifier in [soltail-guard](https://github.com/kleitonbernardino-lab/soltail-guard) (CI green in 3 runtimes), Go contribution to [google/osv-scalibr](https://github.com/google/osv-scalibr/pull/2732), TypeScript/Node CLI work in open PRs.
+### High-reliability systems, C++17 & hybrid post-quantum security — strength: proven in own modules & volume
+Lock-free C++17 primitives, fail-closed hybrid post-quantum key establishment (`X25519 + ML-KEM-768`), and TypeScript/Node.js & Go services, CLIs, and MCP bridges. 34,776 lines of public authored code across 12 languages — explore it [by language, with receipts](https://kleitonbernardino-lab.github.io/languages.html).
+Receipts: [cpp17-simhash-ringbuf](https://github.com/kleitonbernardino-lab/cpp17-simhash-ringbuf) (`g++`/`clang++` `-Werror` CI), [pqc-hybrid-kem-handshake](https://github.com/kleitonbernardino-lab/pqc-hybrid-kem-handshake) (Node 22 CI), Node 22 SDK + Go cross-verifier in [soltail-guard](https://github.com/kleitonbernardino-lab/soltail-guard), Go PR in [google/osv-scalibr#2732](https://github.com/google/osv-scalibr/pull/2732).
 
 ### Web3 security & protocol forensics — strength: proven in own product
-Deterministic token forensics, cryptographic receipts (RFC 8785 JCS + Ed25519), cross-runtime verification in Python, Go and TypeScript.
-Receipts: [soltail-guard](https://github.com/kleitonbernardino-lab/soltail-guard) v2.1, [live app](https://soltail-guard.vercel.app).
+Deterministic token forensics, cryptographic receipts (RFC 8785 JCS + Ed25519), cross-runtime verification in Python, Go, and TypeScript.
+Receipts: [soltail-guard](https://github.com/kleitonbernardino-lab/soltail-guard) [v2.1.0](https://github.com/kleitonbernardino-lab/soltail-guard/releases/tag/v2.1.0), [live app](https://soltail-guard.vercel.app).
 
 ### Work with me
+- Direct email: [kleiton@genesixsa.com.br](mailto:kleiton@genesixsa.com.br)
 - Portfolio: [kleitonbernardino-lab.github.io](https://kleitonbernardino-lab.github.io)
-- Company: [GenesiX S.A.](https://genesixsa.com.br)
-
-
+- Company: [GenesiX S.A.](https://genesixsa.com.br) (Paulista, PE, Brazil · Remote worldwide, `UTC-3`)
+- Engagement format: B2B consulting, fixed-scope deliverables, and technical audits — scope-based quote upon technical brief.
