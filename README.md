@@ -85,17 +85,17 @@ This chart is level 1 only: public authored code — own repositories plus exter
 
 | Language | Lines | Share | Where it is proven |
 |---|---:|---:|---|
-| TypeScript | 12,615 | 38.2% | own 238 · merged +0 · open +11,689 |
-| Python | 11,967 | 36.2% | own 9,663 · merged +618 · open +1,604 |
-| Lateralus (.ltl) | 3,724 | 11.3% | own 0 · merged +0 · open +3,724 |
-| JavaScript | 2,441 | 7.4% | own 43 · merged +0 · open +1,994 |
-| Go | 1,913 | 5.8% | own 385 · merged +0 · open +538 |
-| SQL | 144 | 0.4% | own 0 · merged +0 · open +144 |
-| HTML | 144 | 0.4% | own 100 · merged +0 · open +44 |
-| CSS | 46 | 0.1% | own 0 · merged +0 · open +46 |
-| Solidity | 17 | 0.1% | own 0 · merged +0 · open +0 |
-| Rust | 12 | 0.0% | own 0 · merged +0 · open +0 |
-| Shell | 1 | 0.0% | own 0 · merged +0 · open +0 |
+| TypeScript | 12,615 | 38.2% | own 238 · merged +0 · open +11,689 · closed +688 |
+| Python | 11,967 | 36.2% | own 9,663 · merged +618 · open +1,604 · closed +82 |
+| Lateralus (.ltl) | 3,724 | 11.3% | own 0 · merged +0 · open +3,724 · closed +0 |
+| JavaScript | 2,441 | 7.4% | own 43 · merged +0 · open +1,994 · closed +404 |
+| Go | 1,913 | 5.8% | own 385 · merged +0 · open +538 · closed +990 |
+| SQL | 144 | 0.4% | own 0 · merged +0 · open +144 · closed +0 |
+| HTML | 144 | 0.4% | own 100 · merged +0 · open +44 · closed +0 |
+| CSS | 46 | 0.1% | own 0 · merged +0 · open +46 · closed +0 |
+| Solidity | 17 | 0.1% | own 0 · merged +0 · open +0 · closed +17 |
+| Rust | 12 | 0.0% | own 0 · merged +0 · open +0 · closed +12 |
+| Shell | 1 | 0.0% | own 0 · merged +0 · open +0 · closed +1 |
 
 Strongest receipts: Python merged at [NVIDIA/cudaq-pulse#1101](https://github.com/NVIDIA/cudaq-pulse/pull/1101); TypeScript in [gloam-labs/wraith#550](https://github.com/gloam-labs/wraith/pull/550) (open); JavaScript/Node.js CLI in [gloam-labs/wraith#538](https://github.com/gloam-labs/wraith/pull/538) (open) and the Node 22 SDK in [soltail-guard](https://github.com/kleitonbernardino-lab/soltail-guard); Go in [google/osv-scalibr#2732](https://github.com/google/osv-scalibr/pull/2732) (open) and soltail-guard's cross-runtime verifier.
 
