@@ -27,8 +27,6 @@ Building high-reliability software across **Python, C++17, Rust, Go, and TypeScr
 - **[`drake-formal-cbf`](https://github.com/kleitonbernardino-lab/drake-formal-cbf) (`Python` / `MIT Drake`):** Formal safety verification and certificate generation for Control Barrier Functions (CBFs) in [MIT Drake](https://github.com/RobotLocomotion/drake) using Sum-of-Squares (SOS) optimization and differential Riccati verification.
 - **[`lerobot-keyframe-distillation`](https://github.com/kleitonbernardino-lab/lerobot-keyframe-distillation) (`Python` / `Hugging Face LeRobot`):** Dynamic keyframe distillation for [Hugging Face LeRobot](https://github.com/huggingface/lerobot) teleoperation datasets, reducing dataset storage by 78.4% while preserving 100% of contact-phase transitions and sub-millimeter grasp boundaries.
 - **[`mink-oscbf`](https://github.com/kleitonbernardino-lab/mink-oscbf) (`Python` / `Inria Mink`):** Operational Space Control Barrier Functions for differential inverse kinematics in [Inria Mink](https://github.com/stephane-caron/mink), mapping task-space forward invariance sets directly to convex QP linear inequalities at > 450 Hz.
-- **[`mujoco-playground-sim2real`](https://github.com/kleitonbernardino-lab/mujoco-playground-sim2real) (`Python` / `Google DeepMind MuJoCo`):** Domain randomization and simulation-to-reality transfer verification suite with order-insensitive contact matching and stage-by-stage kinematic parity auditing at 9,300+ Hz.
-- **[`rmw-zenoh-shm-auth`](https://github.com/kleitonbernardino-lab/rmw-zenoh-shm-auth) (`Python` / `ROS 2` / `Eclipse Zenoh`):** Sub-millisecond constant-time zero-copy shared memory session authenticator with atomic finite-state loan lifecycle, sliding window anti-replay, and 40,000+ msgs/sec throughput.
 
 #### 2. [`NVIDIA/cudaq-pulse`](https://github.com/NVIDIA/cudaq-pulse) — Verified Validation & Documentation Contributions (`Python` / `Sphinx`)
 
@@ -49,11 +47,13 @@ Building high-reliability software across **Python, C++17, Rust, Go, and TypeScr
 - **Artifacts:** [Physical QPU Receipt](https://github.com/kleitonbernardino-lab/qiskit-neat-fold/blob/main/PROVA_FISICA_QPU_HERON_R2.md) | [Interactive Estimator](https://qiskit-neat-fold.vercel.app)
 
 #### 4. Polyglot Systems, Protocols & Developer Tooling (`Rust`, `Go`, `TypeScript`, `Python`)
+
+> `soltail-guard` is my own project. The items marked *(fork / contribution)* are contributions to third-party projects, not my own repositories.
 - **[`soltail-guard`](https://github.com/kleitonbernardino-lab/soltail-guard) (`Python` / `Go` / `TypeScript` / `Solana`):** Deterministic Solana long-tail token forensics, verifiable cryptographic receipts (`RFC 8785 JCS + Ed25519`), cross-runtime multi-engine verifiers (`verifier-go/` `<40ms`, `sdk/ts/`), and live MCP AI Agent integration. [Live App](https://soltail-guard.vercel.app) | [Demo Video](https://github.com/kleitonbernardino-lab/soltail-guard)
-- **[`kinlock-registry`](https://github.com/kleitonbernardino-lab/kinlock-registry) (`TypeScript`):** Public payee registry with schema validation and on-chain hash verification.
-- **[`aidline-contracts`](https://github.com/kleitonbernardino-lab/aidline-contracts) (`Rust / Soroban`):** Milestone-based escrow smart contracts with strict authorization and TTL footprint safety.
-- **[`xe`](https://github.com/kleitonbernardino-lab/xe) (`Go`):** Layer-1 decentralized compute & networking protocol contributions (bounded pagination, LRU rate limiting, PoW difficulty bounds).
-- **[`raycast-multi-translate`](https://github.com/kleitonbernardino-lab/raycast-multi-translate) (`TypeScript`):** Concurrent multi-provider translation extension with resilient fallback handling.
+- **[`kinlock-registry`](https://github.com/kleitonbernardino-lab/kinlock-registry) (`TypeScript`) *(fork / contribution)*:** Public payee registry with schema validation and on-chain hash verification.
+- **[`aidline-contracts`](https://github.com/kleitonbernardino-lab/aidline-contracts) (`Rust / Soroban`) *(fork / contribution, archived)*:** Milestone-based escrow smart contracts with strict authorization and TTL footprint safety.
+- **[`xe`](https://github.com/kleitonbernardino-lab/xe) (`Go`) *(fork / contribution)*:** Layer-1 decentralized compute & networking protocol contributions (bounded pagination, LRU rate limiting, PoW difficulty bounds).
+- **[`raycast-multi-translate`](https://github.com/kleitonbernardino-lab/raycast-multi-translate) (`TypeScript`) *(fork / contribution)*:** Concurrent multi-provider translation extension with resilient fallback handling.
 
 ---
 
