@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="980" height="937" viewBox="0 0 980 937" role="img" aria-label="Kleiton Bernardino authored code by language: 34,776 public lines across 12 languages including C++17 (466 lines), TypeScript 37.6 percent, Python 36.6 percent; plus private aggregate panel">
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="937" viewBox="0 0 980 937" role="img" aria-label="Kleiton Bernardino authored code by language: 34,787 public lines across 12 languages including C++17 (477 lines), TypeScript 37.6 percent, Python 36.6 percent; plus private aggregate panel">
 <rect width="980" height="937" fill="#0b1120"/>
 <g font-family="system-ui,-apple-system,'Segoe UI',sans-serif">
 <text x="24" y="36" font-size="21" font-weight="700" fill="#e5e7eb">Languages, with receipts — Kleiton Bernardino</text>
-<text x="24" y="58" font-size="12" fill="#9ca3af">Public authored code: own repos (current lines) + external PR additions, by extension · 34,776 lines · 12 languages · forks alone do not count · 2026-12-21</text>
+<text x="24" y="58" font-size="12" fill="#9ca3af">Public authored code: own repos (current lines) + external PR additions, by extension · 34,787 lines · 12 languages · forks alone do not count · 2026-12-21</text>
 <rect x="215" y="82" width="12" height="12" fill="#38bdf8"/><text x="232" y="93" font-size="11" fill="#9ca3af">Own repos</text><rect x="365" y="82" width="12" height="12" fill="#34d399"/><text x="382" y="93" font-size="11" fill="#9ca3af">Merged PRs</text><rect x="515" y="82" width="12" height="12" fill="#f59e0b"/><text x="532" y="93" font-size="11" fill="#9ca3af">Open PRs</text><rect x="665" y="82" width="12" height="12" fill="#64748b"/><text x="682" y="93" font-size="11" fill="#9ca3af">Closed PRs</text>
 <text x="24" y="133" font-size="13" fill="#e5e7eb">TypeScript</text>
 <rect x="215" y="118" width="530" height="20" rx="4" fill="#1f2937"/>
@@ -35,8 +35,8 @@
 <text x="760" y="269" font-family="ui-monospace,monospace" font-size="12" fill="#e5e7eb">1,913 lines · 5.5%</text>
 <text x="24" y="303" font-size="13" fill="#e5e7eb">C++</text>
 <rect x="215" y="288" width="530" height="20" rx="4" fill="#1f2937"/>
-<rect x="215.0" y="288" width="18.9" height="20" fill="#38bdf8"><title>C++ — Own repos: 466</title></rect>
-<text x="760" y="303" font-family="ui-monospace,monospace" font-size="12" fill="#e5e7eb">466 lines · 1.3%</text>
+<rect x="215.0" y="288" width="18.9" height="20" fill="#38bdf8"><title>C++ — Own repos: 477</title></rect>
+<text x="760" y="303" font-family="ui-monospace,monospace" font-size="12" fill="#e5e7eb">477 lines · 1.4%</text>
 <text x="24" y="337" font-size="13" fill="#e5e7eb">HTML</text>
 <rect x="215" y="322" width="530" height="20" rx="4" fill="#1f2937"/>
 <rect x="215.0" y="322" width="5.4" height="20" fill="#38bdf8"><title>HTML — Own repos: 133</title></rect>
@@ -109,5 +109,5 @@
 <rect x="215" y="872" width="530" height="17" rx="4" fill="#1f2937"/>
 <rect x="215" y="872" width="4.2" height="17" rx="4" fill="#a78bfa"><title>Other: 0.3% presence in 2 repo(s)</title></rect>
 <text x="760" y="886" font-family="ui-monospace,monospace" font-size="12" fill="#e5e7eb">0.3% · 2 repos</text>
-<text x="24" y="921" font-size="11" fill="#9ca3af">Public % over 34,776 authored lines (rounded shares sum to 99.7%). Private panel uses a separate denominator (4 private repos) — panels are never mixed.</text>
+<text x="24" y="921" font-size="11" fill="#9ca3af">Public % over 34,787 authored lines (rounded shares sum to 99.7%). Private panel uses a separate denominator (4 private repos) — panels are never mixed.</text>
 </g></svg>

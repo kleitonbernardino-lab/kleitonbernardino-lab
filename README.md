@@ -84,7 +84,7 @@ This chart is level 1 only: public authored code — own repositories plus exter
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/svg/languages-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/svg/languages-light.svg" />
-  <img src="assets/svg/languages-dark.svg" width="100%" alt="Public authored code by language: TypeScript 13,091 lines, Python 12,744, Lateralus 3,724, JavaScript 2,441, Go 1,913, C++ 466, plus HTML, SQL, CSS, Solidity, Rust and Shell. Total 34,776 lines across 12 languages." />
+  <img src="assets/svg/languages-dark.svg" width="100%" alt="Public authored code by language: TypeScript 13,091 lines, Python 12,744, Lateralus 3,724, JavaScript 2,441, Go 1,913, C++ 477, plus HTML, SQL, CSS, Solidity, Rust and Shell. Total 34,787 lines across 12 languages." />
 </picture>
 
 | Language | Lines | Share | Where it is proven |
@@ -94,7 +94,7 @@ This chart is level 1 only: public authored code — own repositories plus exter
 | Lateralus (.ltl) | 3,724 | 10.7% | own 0 · merged +0 · open +3,724 · closed +0 |
 | JavaScript | 2,441 | 7.0% | own 43 · merged +0 · open +1,994 · closed +404 |
 | Go | 1,913 | 5.5% | own 385 · merged +0 · open +538 · closed +990 |
-| C++ | 466 | 1.3% | own 466 · merged +0 · open +0 · closed +0 |
+| C++ | 477 | 1.4% | own 477 · merged +0 · open +0 · closed +0 |
 | HTML | 177 | 0.5% | own 133 · merged +0 · open +44 · closed +0 |
 | SQL | 144 | 0.4% | own 0 · merged +0 · open +144 · closed +0 |
 | CSS | 46 | 0.1% | own 0 · merged +0 · open +46 · closed +0 |
@@ -133,7 +133,7 @@ Control Barrier Functions, prescribed-decay Riccati Lyapunov certificates, analy
 Receipts: [mujoco-capsule-box-derivative](https://github.com/kleitonbernardino-lab/mujoco-capsule-box-derivative), [mink-oscbf](https://github.com/kleitonbernardino-lab/mink-oscbf), [drake-formal-cbf](https://github.com/kleitonbernardino-lab/drake-formal-cbf), [lerobot-keyframe-distillation](https://github.com/kleitonbernardino-lab/lerobot-keyframe-distillation) — all Apache-2.0/BSD-3-Clause, with Python 3.10–3.12 CI.
 
 ### High-reliability systems, C++17 & hybrid post-quantum security — strength: proven in own modules & volume
-Lock-free C++17 primitives, fail-closed hybrid post-quantum key establishment (`X25519 + ML-KEM-768`), and TypeScript/Node.js & Go services, CLIs, and MCP bridges. 34,776 lines of public authored code across 12 languages — explore it [by language, with receipts](https://kleitonbernardino-lab.github.io/languages.html).
+Lock-free C++17 primitives, fail-closed hybrid post-quantum key establishment (`X25519 + ML-KEM-768`), and TypeScript/Node.js & Go services, CLIs, and MCP bridges. 34,787 lines of public authored code across 12 languages — explore it [by language, with receipts](https://kleitonbernardino-lab.github.io/languages.html).
 Receipts: [cpp17-simhash-ringbuf](https://github.com/kleitonbernardino-lab/cpp17-simhash-ringbuf) (`g++`/`clang++` `-Werror` CI), [pqc-hybrid-kem-handshake](https://github.com/kleitonbernardino-lab/pqc-hybrid-kem-handshake) (Node 22 CI), Node 22 SDK + Go cross-verifier in [soltail-guard](https://github.com/kleitonbernardino-lab/soltail-guard), Go PR in [google/osv-scalibr#2732](https://github.com/google/osv-scalibr/pull/2732).
 
 ### Web3 security & protocol forensics — strength: proven in own product
