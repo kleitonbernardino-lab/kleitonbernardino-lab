@@ -30,10 +30,17 @@ Building high-reliability software across **Python, C++17, Rust, Go, and TypeScr
 - **[`mujoco-playground-sim2real`](https://github.com/kleitonbernardino-lab/mujoco-playground-sim2real) (`Python` / `Google DeepMind MuJoCo`):** Domain randomization and simulation-to-reality transfer verification suite with order-insensitive contact matching and stage-by-stage kinematic parity auditing at 9,300+ Hz.
 - **[`rmw-zenoh-shm-auth`](https://github.com/kleitonbernardino-lab/rmw-zenoh-shm-auth) (`Python` / `ROS 2` / `Eclipse Zenoh`):** Sub-millisecond constant-time zero-copy shared memory session authenticator with atomic finite-state loan lifecycle, sliding window anti-replay, and 40,000+ msgs/sec throughput.
 
-#### 2. [`NVIDIA/cudaq-pulse`](https://github.com/NVIDIA/cudaq-pulse) — Merged Core & Documentation Contributions (`Python` / `Sphinx`)
+#### 2. [`NVIDIA/cudaq-pulse`](https://github.com/NVIDIA/cudaq-pulse) — Verified Validation & Documentation Contributions (`Python` / `Sphinx`)
+
 - **PR [#438](https://github.com/NVIDIA/cudaq-pulse/pull/438) (Merged):** Input validation rejecting out-of-range readout efficiencies and assignment errors (`[0, 1]`) at quantum system construction time.
+
 - **PR [#439](https://github.com/NVIDIA/cudaq-pulse/pull/439) (Merged):** Single-pass finiteness validation for readout frequency, dispersive shift, and linewidth parameters without hot-path overhead.
+
 - **PR [#445](https://github.com/NVIDIA/cudaq-pulse/pull/445) (Merged):** Technical documentation glossary aligned with guide/code definitions and Sphinx search-ranking safeguards (`CompiledKernel.lower`).
+
+- **PR [#1101](https://github.com/NVIDIA/cudaq-pulse/pull/1101) (Merged):** System-file validation for couplings, residual ZZ entries, controllers, and drive/readout properties, reporting malformed entries as clear validation errors.
+
+- **Verified challenge results (Bronze & Silver):** [pi pulse (#185)](https://github.com/NVIDIA/cudaq-pulse/issues/185), [T1 from shots alone (#186)](https://github.com/NVIDIA/cudaq-pulse/issues/186), and [RB pulse error (#187)](https://github.com/NVIDIA/cudaq-pulse/issues/187) — re-run and verified by the project maintainers and listed in the project documentation ([PR #1143](https://github.com/NVIDIA/cudaq-pulse/pull/1143)).
 
 #### 3. [`qiskit-neat-fold`](https://github.com/kleitonbernardino-lab/qiskit-neat-fold) — Pre-Flight Quantum Noise & Angle-Folding Toolkit (`Python` / `Qiskit` / `Stim`)
 - **Hardware Verification (`156-qubit IBM Heron r2` — `ibm_kingston`, Job `dc5o8c6q4uuc73aajg9g`):**
