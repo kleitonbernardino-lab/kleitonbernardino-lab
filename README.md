@@ -109,7 +109,7 @@ Strongest receipts: Python merged at [NVIDIA/cudaq-pulse#1101](https://github.co
 
 Language presence across my 4 private repositories, published as an aggregate with no names and no content: Python 33.9% · C++ 25.3% · TypeScript 24.1% · HTML 8.0% · JavaScript 5.7% · Rust 1.1% · Jupyter Notebook 0.7% · Cython 0.4% · C 0.3% · CSS 0.3% · Other 0.3%.
 
-Methodology: simple unweighted mean of the per-repository language percentages reported by GitHub, counting 0% where a language is absent — not byte-weighted, and never mixed with the public denominator above.
+Methodology: simple unweighted mean of the per-repository language percentages reported by GitHub, counting 0% where a language is absent — not byte-weighted, rounded to 1 decimal place (sum = 100.1%), and never mixed with the public denominator above.
 </details>
 
 <details>
