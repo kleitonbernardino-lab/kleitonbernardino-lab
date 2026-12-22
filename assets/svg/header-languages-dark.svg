@@ -17,7 +17,7 @@
   <text x="51" y="51" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="22" font-weight="700" fill="#fef08a">04</text>
   <line x1="94" y1="21" x2="94" y2="65" stroke="#d4af37" stroke-opacity="0.32" stroke-width="1"/>
   <text x="114" y="40" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#f8fafc">Languages, with receipts</text>
-  <text x="114" y="64" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12.5" fill="#94a3b8">34,787 Verified Public Lines · 12 Languages · 3 Epistemic Confidence Levels</text>
+  <text x="114" y="64" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13.5" fill="#cbd5e1">34,787 Verified Public Lines · 12 Languages · 3 Epistemic Confidence Levels</text>
   <path d="M 960 43 L 1048 43 L 1064 27 L 1118 27 L 1134 43 L 1154 43" fill="none" stroke="url(#hGold)" stroke-width="1.3" stroke-opacity="0.65"/>
   <circle cx="1064" cy="27" r="2.2" fill="#38bdf8" opacity="0.85"/>
   <polygon points="1162,33 1170,43 1162,53 1154,43" fill="#0a0d14" stroke="#d4af37" stroke-width="1.3"/>

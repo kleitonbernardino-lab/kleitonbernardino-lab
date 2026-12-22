@@ -8,10 +8,10 @@
 <p align="center"><sub><i>Simulation legend: deterministic 2px matter (gold) vs. antimatter (cyan) annihilation (baryon asymmetry η ≈ 6×10⁻¹⁰); the surviving photon traces a 90° Ariadne labyrinth to the diamond vertex — self-hosted SMIL SVG (dark/light, zero JS).</i></sub></p>
 
 <p align="center">
-  <a href="https://kleitonbernardino-lab.github.io"><img src="https://img.shields.io/badge/Portfolio-GitHub%20Pages-0b0e15?style=flat-square&labelColor=090c12&color=38bdf8" alt="Portfolio" /></a>
-  <a href="https://genesixsa.com.br"><img src="https://img.shields.io/badge/GenesiX-genesixsa.com.br-d4af37?style=flat-square&labelColor=090c12&color=d4af37" alt="GenesiX" /></a>
-  <a href="mailto:kleiton@genesixsa.com.br"><img src="https://img.shields.io/badge/Contact-kleiton%40genesixsa.com.br-1e2433?style=flat-square&labelColor=090c12&color=1e2433" alt="Email Kleiton Bernardino" /></a>
-  <a href="https://github.com/kleitonbernardino-lab/qiskit-neat-fold/actions"><img src="https://img.shields.io/github/actions/workflow/status/kleitonbernardino-lab/qiskit-neat-fold/ci.yml?branch=main&label=qiskit-neat-fold%20CI&style=flat-square&labelColor=090c12&color=10b981" alt="qiskit-neat-fold CI" /></a>
+  <a href="https://kleitonbernardino-lab.github.io"><img src="https://img.shields.io/badge/Portfolio-GitHub%20Pages-0e7490?style=flat-square&labelColor=090c12&color=0e7490" alt="Portfolio" /></a>
+  <a href="https://genesixsa.com.br"><img src="https://img.shields.io/badge/GenesiX-genesixsa.com.br-92400e?style=flat-square&labelColor=090c12&color=92400e" alt="GenesiX" /></a>
+  <a href="mailto:kleiton@genesixsa.com.br"><img src="https://img.shields.io/badge/Contact-kleiton%40genesixsa.com.br-1e293b?style=flat-square&labelColor=090c12&color=1e293b" alt="Email Kleiton Bernardino" /></a>
+  <a href="https://github.com/kleitonbernardino-lab/qiskit-neat-fold/actions"><img src="https://img.shields.io/github/actions/workflow/status/kleitonbernardino-lab/qiskit-neat-fold/ci.yml?branch=main&label=qiskit-neat-fold%20CI&style=flat-square&labelColor=090c12&color=047857" alt="qiskit-neat-fold CI" /></a>
 </p>
 
 I work where software stops being abstract: quantum pulses on real hardware, contact Jacobians in a physics engine, safety certificates a controller can actually enforce, lock-free queues and hybrid post-quantum handshakes with deterministic tests. My rule is simple — if I claim it, there is a receipt: a merged PR, a verified challenge, a job ID, a test that ran. AI is one of my tools; the engineering judgment, and the responsibility, are mine.
