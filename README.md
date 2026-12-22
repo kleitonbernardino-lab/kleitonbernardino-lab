@@ -5,6 +5,7 @@
   <source media="(prefers-color-scheme: light)" srcset="assets/svg/hero-light.svg" />
   <img src="assets/svg/hero-dark.svg" width="100%" alt="Kleiton Bernardino — Systems, Quantum Software, Robotics and Protocol Engineer. Co-Founder and Chief Systems Architect at GenesiX, Paulista, PE, Brazil." />
 </picture>
+<p align="center"><sub><i>Simulation legend: deterministic 2px matter (gold) vs. antimatter (cyan) annihilation (baryon asymmetry η ≈ 6×10⁻¹⁰); the surviving photon traces a 90° Ariadne labyrinth to the diamond vertex — self-hosted SMIL SVG (dark/light, zero JS).</i></sub></p>
 
 <p align="center">
   <a href="https://kleitonbernardino-lab.github.io"><img src="https://img.shields.io/badge/Portfolio-GitHub%20Pages-0f172a?style=flat-square" alt="Portfolio" /></a>
