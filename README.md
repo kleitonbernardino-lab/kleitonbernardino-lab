@@ -8,10 +8,10 @@
 <p align="center"><sub><i>Simulation legend: deterministic 2px matter (gold) vs. antimatter (cyan) annihilation (baryon asymmetry η ≈ 6×10⁻¹⁰); the surviving photon traces a 90° Ariadne labyrinth to the diamond vertex — self-hosted SMIL SVG (dark/light, zero JS).</i></sub></p>
 
 <p align="center">
-  <a href="https://kleitonbernardino-lab.github.io"><img src="https://img.shields.io/badge/Portfolio-GitHub%20Pages-0f172a?style=flat-square" alt="Portfolio" /></a>
-  <a href="https://genesixsa.com.br"><img src="https://img.shields.io/badge/GenesiX-genesixsa.com.br-f59e0b?style=flat-square" alt="GenesiX" /></a>
-  <a href="mailto:kleiton@genesixsa.com.br"><img src="https://img.shields.io/badge/Contact-kleiton%40genesixsa.com.br-1e293b?style=flat-square" alt="Email Kleiton Bernardino" /></a>
-  <a href="https://github.com/kleitonbernardino-lab/qiskit-neat-fold/actions"><img src="https://img.shields.io/github/actions/workflow/status/kleitonbernardino-lab/qiskit-neat-fold/ci.yml?branch=main&label=qiskit-neat-fold%20CI&style=flat-square" alt="qiskit-neat-fold CI" /></a>
+  <a href="https://kleitonbernardino-lab.github.io"><img src="https://img.shields.io/badge/Portfolio-GitHub%20Pages-0b0e15?style=flat-square&labelColor=090c12&color=38bdf8" alt="Portfolio" /></a>
+  <a href="https://genesixsa.com.br"><img src="https://img.shields.io/badge/GenesiX-genesixsa.com.br-d4af37?style=flat-square&labelColor=090c12&color=d4af37" alt="GenesiX" /></a>
+  <a href="mailto:kleiton@genesixsa.com.br"><img src="https://img.shields.io/badge/Contact-kleiton%40genesixsa.com.br-1e2433?style=flat-square&labelColor=090c12&color=1e2433" alt="Email Kleiton Bernardino" /></a>
+  <a href="https://github.com/kleitonbernardino-lab/qiskit-neat-fold/actions"><img src="https://img.shields.io/github/actions/workflow/status/kleitonbernardino-lab/qiskit-neat-fold/ci.yml?branch=main&label=qiskit-neat-fold%20CI&style=flat-square&labelColor=090c12&color=10b981" alt="qiskit-neat-fold CI" /></a>
 </p>
 
 I work where software stops being abstract: quantum pulses on real hardware, contact Jacobians in a physics engine, safety certificates a controller can actually enforce, lock-free queues and hybrid post-quantum handshakes with deterministic tests. My rule is simple — if I claim it, there is a receipt: a merged PR, a verified challenge, a job ID, a test that ran. AI is one of my tools; the engineering judgment, and the responsibility, are mine.
@@ -31,7 +31,7 @@ I work where software stops being abstract: quantum pulses on real hardware, con
   <img src="assets/svg/header-quantum-dark.svg" width="100%" alt="01 — Quantum: pulse level, verified" />
 </picture>
 
-**[NVIDIA/cudaq-pulse](https://github.com/NVIDIA/cudaq-pulse)** — validation and documentation contributions, merged by the maintainers:
+- **[NVIDIA/cudaq-pulse](https://github.com/NVIDIA/cudaq-pulse)** — validation and documentation contributions, merged by the maintainers:
 
 <details>
 <summary>The four merged PRs and the verified challenges</summary>
@@ -44,7 +44,7 @@ I work where software stops being abstract: quantum pulses on real hardware, con
 
 </details>
 
-**[qiskit-neat-fold](https://github.com/kleitonbernardino-lab/qiskit-neat-fold)** — pre-flight quantum attenuation, fractional `RZZ` angle canonicalization & static stabilizer syndrome determinism toolkit (`Python` / `Qiskit`, MIT, `38/38` `-W error` tests). Verified on 156-qubit IBM Heron r2 (`ibm_kingston`): valid 2-round stabilizer passed `SyndromeDeterminismVerifier` at 0.0 RU and ran at 98.14% quiet syndrome (`1,005/1,024` shots, `98.83%` joint two-qubit data survival); a corrupted reset/basis circuit was blocked (`BLOCKED: NON_DETERMINISTIC_DETECTOR`) and collapsed to 46.09% quiet syndrome (`53.91%` defect rate) on hardware. [Physical QPU receipt](https://github.com/kleitonbernardino-lab/qiskit-neat-fold/blob/main/PROVA_FISICA_QPU_HERON_R2.md) · [Interactive estimator](https://qiskit-neat-fold.vercel.app)
+- **[qiskit-neat-fold](https://github.com/kleitonbernardino-lab/qiskit-neat-fold)** — pre-flight quantum attenuation, fractional `RZZ` angle canonicalization & static stabilizer syndrome determinism toolkit (`Python` / `Qiskit`, MIT, `38/38` `-W error` tests). Verified on 156-qubit IBM Heron r2 (`ibm_kingston`): valid 2-round stabilizer passed `SyndromeDeterminismVerifier` at 0.0 RU and ran at 98.14% quiet syndrome (`1,005/1,024` shots, `98.83%` joint two-qubit data survival); a corrupted reset/basis circuit was blocked (`BLOCKED: NON_DETERMINISTIC_DETECTOR`) and collapsed to 46.09% quiet syndrome (`53.91%` defect rate) on hardware. [Physical QPU receipt](https://github.com/kleitonbernardino-lab/qiskit-neat-fold/blob/main/PROVA_FISICA_QPU_HERON_R2.md) · [Interactive estimator](https://qiskit-neat-fold.vercel.app)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/svg/header-robotics-dark.svg" />
@@ -54,7 +54,7 @@ I work where software stops being abstract: quantum pulses on real hardware, con
 
 - **[mujoco-capsule-box-derivative](https://github.com/kleitonbernardino-lab/mujoco-capsule-box-derivative)** (`Python` / `MuJoCo`, Apache-2.0): analytical contact Jacobians and exact $C^1$ odd-symmetric mollified capsule-box contact normal derivatives for [Google DeepMind MuJoCo](https://github.com/google-deepmind/mujoco) workflows — ~1.9x faster than geometry-only 6-point centered finite differencing (`< 1e-6` parity across faces, edges, corners, and transition bands).
 - **[mink-oscbf](https://github.com/kleitonbernardino-lab/mink-oscbf)** (`Python` / `mink`, Apache-2.0): Operational Space Control Barrier Functions with closed-form 6-DOF Jacobian and fail-closed QP inequalities for differential inverse kinematics in [mink](https://github.com/kevinzakka/mink) at >500 Hz.
-- **[drake-formal-cbf](https://github.com/kleitonbernardino-lab/drake-formal-cbf)** (`Python` / `Drake`, BSD-3-Clause): prescribed-stability backward Differential Riccati Equation (DRE) Lyapunov contraction and High-Order Control Barrier Function certificate exporter for [MIT Drake](https://github.com/RobotLocomotion/drake) manipulator trajectories.
+- **[drake-formal-cbf](https://github.com/kleitonbernardino-lab/drake-formal-cbf)** (`Python` / `Drake`, BSD-3-Clause): sampled numerical prescribed-stability backward Differential Riccati Equation (DRE) Lyapunov contraction and High-Order Control Barrier Function certificate exporter for [MIT Drake](https://github.com/RobotLocomotion/drake) manipulator trajectories.
 - **[lerobot-keyframe-distillation](https://github.com/kleitonbernardino-lab/lerobot-keyframe-distillation)** (`Python` / `LeRobot`, Apache-2.0): vectorized keyframe distillation (including stationary discrete apex reversals) and tactile-free contact-stall grasp verification for [Hugging Face LeRobot](https://github.com/huggingface/lerobot) teleoperation streams.
 
 <picture>
@@ -76,7 +76,11 @@ Contributions to third-party projects — forks, not my own repositories:
 
 ---
 
-## 04 — Languages, with receipts
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/svg/header-languages-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/svg/header-languages-light.svg" />
+  <img src="assets/svg/header-languages-dark.svg" width="100%" alt="04 — Languages, with receipts" />
+</picture>
 
 Zero trust, yet seeking trust — so every claim here is labeled by level: **(1) publicly verifiable**, anyone can click and check; **(2) private, attested in aggregate** by GitHub's own language metadata, no content explorable; **(3) local, declared by me**, work that never leaves my machine, shown only as aggregate I approve. Declared is never dressed as verified.
 
@@ -121,7 +125,11 @@ Core private architectures, databases, and local RAG workspaces remain strictly 
 
 ---
 
-## 05 — Terrains already crossed
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/svg/header-terrains-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/svg/header-terrains-light.svg" />
+  <img src="assets/svg/header-terrains-dark.svg" width="100%" alt="05 — Terrains already crossed" />
+</picture>
 
 My way into a problem is Ariadne's: enter the labyrinth, deal with what is inside, and come out without losing the thread. Here the thread is the receipt trail — every terrain below is ground already crossed, with the proof linked. AI is one of my tools; the engineering judgment, and the responsibility for what ships, are mine.
 
