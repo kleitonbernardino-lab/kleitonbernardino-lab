@@ -1,11 +1,9 @@
-<!-- Profile structure: self-hosted animated SVGs (assets/svg/, dark/light via <picture>), numbered sections 01 Quantum / 02 Robotics / 03 Systems / 04 Languages / 05 Services, proof table up top. Elastic by design: every claim links to its receipt. -->
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/svg/hero-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/svg/hero-light.svg" />
   <img src="assets/svg/hero-dark.svg" width="100%" alt="Kleiton Bernardino — Systems, Quantum Software, Robotics and Protocol Engineer. Co-Founder and Chief Systems Architect at GenesiX, Paulista, PE, Brazil." />
 </picture>
-<p align="center"><sub><i>Simulation legend: deterministic 2px matter (gold) vs. antimatter (cyan) annihilation (baryon asymmetry η ≈ 6×10⁻¹⁰); the surviving photon traces a 90° Ariadne labyrinth to the diamond vertex — self-hosted SMIL SVG (dark/light, zero JS).</i></sub></p>
+<p align="center"><sub><i>In the beginning, matter and antimatter met in the dark and annihilated — leaving one surviving spark in a billion. That lone photon threads the labyrinth, crosses GenesiX, and comes to rest as the living light above the <b>i</b> of IAriadne.</i></sub></p>
 
 <p align="center">
   <a href="https://kleitonbernardino-lab.github.io"><img src="https://img.shields.io/badge/Portfolio-GitHub%20Pages-0e7490?style=flat-square&labelColor=090c12&color=0e7490" alt="Portfolio" /></a>
