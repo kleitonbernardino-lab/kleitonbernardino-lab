@@ -62,7 +62,7 @@ I work where software stops being abstract: quantum pulses on real hardware, con
   <img src="assets/svg/header-systems-dark.svg" width="100%" alt="03 — Systems and protocols" />
 </picture>
 
-- **[soltail-guard](https://github.com/kleitonbernardino-lab/soltail-guard)** (`Python` / `Go` / `TypeScript` / `Solana`, MIT, `v2.1.0`) — my own project: deterministic Solana SPL & Token-2022 long-tail forensics with verifiable cryptographic receipts (RFC 8785 JCS + Ed25519) and cross-runtime verifiers. [Live app](https://soltail-guard.vercel.app)
+- **[soltail-guard](https://github.com/kleitonbernardino-lab/soltail-guard)** (`Python` / `Go` / `TypeScript` / `Solana`, MIT, `v2.1.2`) — my own project: deterministic Solana SPL & Token-2022 long-tail forensics with verifiable cryptographic receipts (RFC 8785 JCS + Ed25519) and cross-runtime verifiers. [Live app](https://soltail-guard.vercel.app)
 - **[cpp17-simhash-ringbuf](https://github.com/kleitonbernardino-lab/cpp17-simhash-ringbuf)** (`C++17` / `CMake`, Apache-2.0) — my own module: zero-dependency cache-line-aligned lock-free SPSC ring buffer (`336.02 Mops/s`) and deterministic 64-bit Charikar SimHash sliding near-duplicate filter, compiled under `g++` and `clang++` with `-Wall -Wextra -Wpedantic -Werror`.
 - **[pqc-hybrid-kem-handshake](https://github.com/kleitonbernardino-lab/pqc-hybrid-kem-handshake)** (`TypeScript` / `Node.js 22`, MIT) — educational reference demo: fail-closed `X25519 + ML-KEM-768` (NIST FIPS 203) hybrid post-quantum key encapsulation handshake using `node:crypto` and `@noble/post-quantum` with transcript-bound `HKDF-SHA256` combiner, deterministic seed checks, and tamper tests (`4.08 ms` full round-trip).
 
@@ -120,28 +120,27 @@ Core private architectures, databases, and local RAG workspaces remain strictly 
 
 ---
 
-## 05 — What I can do for you
+## 05 — Terrains already crossed
 
-I build where software meets physics and where correctness has to be proven, not promised. AI is one of my tools; the engineering judgment — and the responsibility for what ships — are mine. Every claim below links its receipt.
+My way into a problem is Ariadne's: enter the labyrinth, deal with what is inside, and come out without losing the thread. Here the thread is the receipt trail — every terrain below is ground already crossed, with the proof linked. AI is one of my tools; the engineering judgment, and the responsibility for what ships, are mine.
 
-### Quantum software, pulse level — strength: proven externally
-Validation, pre-flight screening, angle canonicalization, and pulse-to-QEC leakage tooling for quantum SDKs and hardware pipelines.
+### Quantum software, pulse level
+Validation, pre-flight screening, angle canonicalization, and pulse-to-QEC leakage tooling for quantum SDKs and hardware pipelines — merged upstream, verified on hardware.
 Receipts: 4 merged PRs in [NVIDIA/cudaq-pulse](https://github.com/NVIDIA/cudaq-pulse/pull/1101), Bronze & Silver in 3 maintainer-verified challenges, [qiskit-neat-fold](https://github.com/kleitonbernardino-lab/qiskit-neat-fold) verified on a 156-qubit IBM Heron r2.
 
-### Robotics & formal control — strength: proven in own projects
-Control Barrier Functions, prescribed-decay Riccati Lyapunov certificates, analytical contact Jacobians, and teleoperation dataset distillation — safety you can certify, not just simulate.
+### Robotics & formal control
+Control Barrier Functions, prescribed-decay Riccati Lyapunov certificates, analytical contact Jacobians, and teleoperation dataset distillation — safety certified, not just simulated.
 Receipts: [mujoco-capsule-box-derivative](https://github.com/kleitonbernardino-lab/mujoco-capsule-box-derivative), [mink-oscbf](https://github.com/kleitonbernardino-lab/mink-oscbf), [drake-formal-cbf](https://github.com/kleitonbernardino-lab/drake-formal-cbf), [lerobot-keyframe-distillation](https://github.com/kleitonbernardino-lab/lerobot-keyframe-distillation) — all Apache-2.0/BSD-3-Clause, with Python 3.10–3.12 CI.
 
-### High-reliability systems, C++17 & hybrid post-quantum security — strength: proven in own modules & volume
+### High-reliability systems, C++17 & hybrid post-quantum security
 Lock-free C++17 primitives, fail-closed hybrid post-quantum key establishment (`X25519 + ML-KEM-768`), and TypeScript/Node.js & Go services, CLIs, and MCP bridges. 34,787 lines of public authored code across 12 languages — explore it [by language, with receipts](https://kleitonbernardino-lab.github.io/languages.html).
 Receipts: [cpp17-simhash-ringbuf](https://github.com/kleitonbernardino-lab/cpp17-simhash-ringbuf) (`g++`/`clang++` `-Werror` CI), [pqc-hybrid-kem-handshake](https://github.com/kleitonbernardino-lab/pqc-hybrid-kem-handshake) (Node 22 CI), Node 22 SDK + Go cross-verifier in [soltail-guard](https://github.com/kleitonbernardino-lab/soltail-guard), Go PR in [google/osv-scalibr#2732](https://github.com/google/osv-scalibr/pull/2732).
 
-### Web3 security & protocol forensics — strength: proven in own product
-Deterministic token forensics, cryptographic receipts (RFC 8785 JCS + Ed25519), cross-runtime verification in Python, Go, and TypeScript.
-Receipts: [soltail-guard](https://github.com/kleitonbernardino-lab/soltail-guard) `v2.1.0`, [live app](https://soltail-guard.vercel.app).
+### Web3 security & protocol forensics
+Deterministic token forensics, cryptographic receipts (RFC 8785 JCS + Ed25519), cross-runtime verification in Python, Go, and TypeScript — running live, replayable offline.
+Receipts: [soltail-guard](https://github.com/kleitonbernardino-lab/soltail-guard) `v2.1.2`, [live app](https://soltail-guard.vercel.app).
 
-### Work with me
+### Contact
 - Direct email: [kleiton@genesixsa.com.br](mailto:kleiton@genesixsa.com.br)
 - Portfolio: [kleitonbernardino-lab.github.io](https://kleitonbernardino-lab.github.io)
 - Company: [GenesiX S.A.](https://genesixsa.com.br) (Paulista, PE, Brazil · Remote worldwide, `UTC-3`)
-- Engagement format: B2B consulting, fixed-scope deliverables, and technical audits — scope-based quote upon technical brief.
