@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/svg/hero-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/svg/hero-light.svg" />
-  <img src="assets/svg/hero-dark.svg" width="100%" alt="Kleiton Bernardino — Systems, Quantum Software, Robotics and Protocol Engineer. Co-Founder and Chief Systems Architect at GenesiX, Paulista, PE, Brazil." />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/svg/hero-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/svg/hero-light.svg?v=2" />
+  <img src="assets/svg/hero-dark.svg?v=2" width="100%" alt="Kleiton Bernardino — Systems, Quantum Software, Robotics and Protocol Engineer. Co-Founder and Chief Systems Architect at GenesiX, Paulista, PE, Brazil." />
 </picture>
 <p align="center"><sub><i>In the beginning, matter and antimatter met in the dark and annihilated — leaving one surviving spark in a billion. That lone photon threads the labyrinth, crosses GenesiX, and comes to rest as the living light above the <b>i</b> of IAriadne.</i></sub></p>
 
