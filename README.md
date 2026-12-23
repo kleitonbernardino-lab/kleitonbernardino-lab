@@ -3,7 +3,7 @@
   <source media="(prefers-color-scheme: light)" srcset="assets/svg/hero-light.svg?v=2" />
   <img src="assets/svg/hero-dark.svg?v=2" width="100%" alt="Kleiton Bernardino — Systems, Quantum Software, Robotics and Protocol Engineer. Co-Founder and Chief Systems Architect at GenesiX, Paulista, PE, Brazil." />
 </picture>
-<p align="center"><sub><i>In the beginning, matter and antimatter met in the dark and annihilated — leaving one surviving spark in a billion. That lone photon threads the labyrinth, crosses GenesiX, and comes to rest as the living light above the <b>i</b> of IAriadne.</i></sub></p>
+<p align="center"><sub><i>In the beginning, matter and antimatter met in the dark and annihilated — leaving one surviving spark in a billion. That lone photon threads the labyrinth, crosses GenesiX, and comes to rest as the living light above the <b>i</b> of IAriadne.</i><br />Simulation legend: deterministic 2px matter (gold) vs. antimatter (cyan) annihilation (baryon asymmetry &eta; &approx; 6&times;10<sup>&minus;10</sup>); the surviving photon traces a 90&deg; Ariadne labyrinth to the diamond vertex — self-hosted SMIL SVG (zero JS).</sub></p>
 
 <p align="center">
   <a href="https://kleitonbernardino-lab.github.io"><img src="https://img.shields.io/badge/Portfolio-GitHub%20Pages-0e7490?style=flat-square&labelColor=090c12&color=0e7490" alt="Portfolio" /></a>
@@ -94,7 +94,7 @@ This chart is level 1 only: public authored code — own repositories plus exter
 |---|---:|---:|---|
 | TypeScript | 13,091 | 37.6% | own 714 · merged +0 · open +11,689 · closed +688 |
 | Python | 12,744 | 36.6% | own 10,440 · merged +618 · open +1,604 · closed +82 |
-| Lateralus (.ltl) | 3,724 | 10.7% | own 0 · merged +0 · open +3,724 · closed +0 |
+| Lateralus (.ltl) | 3,724 | 10.7% | own 0 · merged +0 · open +0 · closed +3,724 |
 | JavaScript | 2,441 | 7.0% | own 43 · merged +0 · open +1,994 · closed +404 |
 | Go | 1,913 | 5.5% | own 385 · merged +0 · open +538 · closed +990 |
 | C++ | 477 | 1.4% | own 477 · merged +0 · open +0 · closed +0 |
@@ -104,6 +104,8 @@ This chart is level 1 only: public authored code — own repositories plus exter
 | Solidity | 17 | 0.0% | own 0 · merged +0 · open +0 · closed +17 |
 | Rust | 12 | 0.0% | own 0 · merged +0 · open +0 · closed +12 |
 | Shell | 1 | 0.0% | own 0 · merged +0 · open +0 · closed +1 |
+
+*Shares sum to 99.8% due to single-decimal rounding across 12 languages.*
 
 Strongest receipts: Python merged at [NVIDIA/cudaq-pulse#1101](https://github.com/NVIDIA/cudaq-pulse/pull/1101) and 6 own scientific/verification repos; C++17 in [cpp17-simhash-ringbuf](https://github.com/kleitonbernardino-lab/cpp17-simhash-ringbuf) (`g++`/`clang++` `-Werror` CI); TypeScript in [pqc-hybrid-kem-handshake](https://github.com/kleitonbernardino-lab/pqc-hybrid-kem-handshake) (Node 22 CI), [soltail-guard](https://github.com/kleitonbernardino-lab/soltail-guard), and [gloam-labs/wraith#550](https://github.com/gloam-labs/wraith/pull/550) (open); JavaScript/Node.js CLI in [gloam-labs/wraith#538](https://github.com/gloam-labs/wraith/pull/538) (open); Go in [soltail-guard](https://github.com/kleitonbernardino-lab/soltail-guard) and [google/osv-scalibr#2732](https://github.com/google/osv-scalibr/pull/2732) (open).
 
