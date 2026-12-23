@@ -1,9 +1,9 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/svg/hero-dark.svg?v=2" />
   <source media="(prefers-color-scheme: light)" srcset="assets/svg/hero-light.svg?v=2" />
-  <img src="assets/svg/hero-dark.svg?v=2" width="100%" alt="Kleiton Bernardino — Systems, Quantum Software, Robotics and Protocol Engineer. Co-Founder and Chief Systems Architect at GenesiX, Paulista, PE, Brazil." />
+  <img src="assets/svg/hero-dark.svg?v=2" width="100%" alt="Kleiton Bernardino — GenesiX Systems & Security Lab. Systems, Quantum Software, Robotics and Protocol Engineering, Paulista, PE, Brazil." />
 </picture>
-<p align="center"><sub><i>In the beginning, matter and antimatter met in the dark and annihilated — leaving one surviving spark in a billion. That lone photon threads the labyrinth, crosses GenesiX, and comes to rest as the living light above the <b>i</b> of IAriadne.</i><br />Simulation legend: deterministic 2px matter (gold) vs. antimatter (cyan) annihilation (baryon asymmetry &eta; &approx; 6&times;10<sup>&minus;10</sup>); the surviving photon traces a 90&deg; Ariadne labyrinth to the diamond vertex — self-hosted SMIL SVG (zero JS).</sub></p>
+<p align="center"><sub><i>In the beginning, matter and antimatter met in the dark and annihilated — leaving one surviving spark in a billion. That lone photon threads the labyrinth, crosses GenesiX, and illuminates the path of verified systems engineering.</i><br />Simulation legend: deterministic 2px matter (gold) vs. antimatter (cyan) annihilation (baryon asymmetry &eta; &approx; 6&times;10<sup>&minus;10</sup>); the surviving photon traces a 90&deg; labyrinth to the diamond vertex — self-hosted SMIL SVG (zero JS).</sub></p>
 
 <p align="center">
   <a href="https://kleitonbernardino-lab.github.io"><img src="https://img.shields.io/badge/Portfolio-GitHub%20Pages-0e7490?style=flat-square&labelColor=090c12&color=0e7490" alt="Portfolio" /></a>
@@ -12,7 +12,7 @@
   <a href="https://github.com/kleitonbernardino-lab/qiskit-neat-fold/actions"><img src="https://img.shields.io/github/actions/workflow/status/kleitonbernardino-lab/qiskit-neat-fold/ci.yml?branch=main&label=qiskit-neat-fold%20CI&style=flat-square&labelColor=090c12&color=047857" alt="qiskit-neat-fold CI" /></a>
 </p>
 
-I work where software stops being abstract: quantum pulses on real hardware, contact Jacobians in a physics engine, safety certificates a controller can actually enforce, lock-free queues and hybrid post-quantum handshakes with deterministic tests. My rule is simple — if I claim it, there is a receipt: a merged PR, a verified challenge, a job ID, a test that ran. AI is one of my tools; the engineering judgment, and the responsibility, are mine.
+At **GenesiX Systems & Security Lab**, we engineer where software stops being abstract: quantum pulses on real hardware, contact Jacobians in a physics engine, safety certificates a controller can actually enforce, lock-free queues, AST-level compiler optimizations, and hybrid post-quantum handshakes with deterministic tests. Our operating rule is simple — if we claim it, there is an empirical receipt: a merged PR, a verified challenge, a job ID, or a test that ran. AI assists our workflows; engineering judgment, formal validation, and production responsibility are strictly ours.
 
 | Proof, not adjectives | Where to check |
 |---|---|
@@ -21,6 +21,8 @@ I work where software stops being abstract: quantum pulses on real hardware, con
 | Circuit verified on 156-qubit IBM Heron r2 | [QPU receipt](https://github.com/kleitonbernardino-lab/qiskit-neat-fold/blob/main/PROVA_FISICA_QPU_HERON_R2.md) (`38/38` strict `-W error` tests across Python 3.10–3.12) |
 | C++17 lock-free SPSC queue & 64-bit SimHash filter | [cpp17-simhash-ringbuf](https://github.com/kleitonbernardino-lab/cpp17-simhash-ringbuf) (`g++` & `clang++` `-Werror` CI · `336.02 Mops/s`) |
 | Hybrid post-quantum KEM (`X25519 + ML-KEM-768` FIPS 203) | [pqc-hybrid-kem-handshake](https://github.com/kleitonbernardino-lab/pqc-hybrid-kem-handshake) (Node 22 CI · determinism & fail-closed tamper tests) |
+| Web performance & AST bundling (-43.5% gzip) | 758 kB &rarr; 428 kB gzip with 305 passing unit tests ([Rollup/Vite AST diagnostics](https://github.com/ketchalegend/gocalma/issues/5)) |
+| Cross-module taint tracking & static analysis | Windows runner stream buffering and reachability regression suite ([NVIDIA/SkillSpector#1495](https://github.com/NVIDIA/SkillSpector/pull/1495#pullrequestreview-6479563203)) |
 | 8 own public projects, all with green CI & SPDX licenses | Repositories below — Apache-2.0 / BSD-3-Clause / MIT |
 
 <picture>
@@ -118,9 +120,9 @@ Methodology: simple unweighted mean of the per-repository language percentages r
 </details>
 
 <details>
-<summary>Level 3 — Local offline reserve: declared by me (never uploaded)</summary>
+<summary>Level 3 — Local engineering reserve: declared aggregate (never uploaded)</summary>
 
-Core private architectures, databases, and local RAG workspaces remain strictly on local hardware and offline backup (`50,525` authored code files inventoried by metadata: Python 75.5%, JavaScript 23.8%, plus Rust, Go, TypeScript, C/C++17, SQL, and Shell). This level is explicitly self-declared — never counted in the verified chart above.
+Behind our public open-source contributions lies an indexed engineering archive of over 50,000 authored modules, test harnesses, and internal tools built over years of continuous systems engineering across Python (75.5%), JavaScript/TypeScript (23.8%), plus Rust, Go, C/C++17, SQL, and Shell. Rather than publishing uncurated bulk code or speculative repositories, we distill focused, standalone production components into MIT/Apache-2.0 public references with deterministic CI, strict compilation flags (`-Werror`), and reproducible benchmarks. This level is explicitly self-declared and excluded from the public verified chart above.
 </details>
 
 ---
@@ -131,7 +133,15 @@ Core private architectures, databases, and local RAG workspaces remain strictly 
   <img src="assets/svg/header-terrains-dark.svg" width="100%" alt="05 — Terrains already crossed" />
 </picture>
 
-My way into a problem is Ariadne's: enter the labyrinth, deal with what is inside, and come out without losing the thread. Here the thread is the receipt trail — every terrain below is ground already crossed, with the proof linked. AI is one of my tools; the engineering judgment, and the responsibility for what ships, are mine.
+Our approach to complex engineering bottlenecks is empirical and diplomatic: we focus on the technical pathology, never on personal critique. We clone the environment, isolate root causes with deterministic tests, eliminate regressions, and leave an auditable receipt trail. AI assists our workflows; engineering judgment, formal validation, and production responsibility are strictly ours.
+
+### High-performance web architecture & compiler optimization
+AST-level tree-shaking, bundler pass tuning, and memory-efficient runtime optimization for production Web apps.
+Receipts: 43.5% bundle reduction (758 kB to 428 kB gzip) with 100% test preservation (305 passing unit tests), Rollup/Vite AST diagnostics on [gocalma#5](https://github.com/ketchalegend/gocalma/issues/5).
+
+### Enterprise static analysis & runtime security
+Data-flow taint tracking, cross-module reachability analysis, and cross-platform CI stream stabilization.
+Receipts: Verification and regression tests for cross-module taint tracking and Windows runner I/O buffering on [NVIDIA/SkillSpector#1495](https://github.com/NVIDIA/SkillSpector/pull/1495#pullrequestreview-6479563203).
 
 ### Quantum software, pulse level
 Validation, pre-flight screening, angle canonicalization, and pulse-to-QEC leakage tooling for quantum SDKs and hardware pipelines — merged upstream, verified on hardware.
